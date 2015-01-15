@@ -1,0 +1,3 @@
+### How did Professor Anderson include an emoji character in the homepage of the wiki?
+
+He used the [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com) to look up the Markdown code that he wanted.

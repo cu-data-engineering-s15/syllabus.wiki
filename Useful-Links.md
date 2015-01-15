@@ -7,6 +7,7 @@ It's the [Student Pack](https://education.github.com/pack) provided by GitHub's 
 He used the [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com) to look up the Markdown code that he wanted.
 
 ### Technologies
+ [Markdown Basics](https://github.com/taylordusting/s15_Taylor_markdown "Taylor's repo")
 
 #### HTTP Frameworks
 

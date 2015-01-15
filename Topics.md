@@ -8,32 +8,35 @@ The categories below are just an initial set. They will definitely expand and ev
 
 #### Client Side
 
-- [] AngularJS
+- [ ] AngularJS
 
 #### Server Side
 
-- [] Sinatra
-- [] Ruby on Rails
-- [] Django
-
+- [ ] Sinatra
+- [ ] Ruby on Rails
+- [ ] Django
 
 ## NoSQL
 
 ### Columnar Data Stores
 
-- [] Cassandra
-- [] Hbase
+- [ ] Cassandra
+- [ ] Hbase
 
 ### Document Stores
 
-- [] MongoDB
-- [] Solr
-- [] CouchDB
+- [ ] MongoDB
+- [ ] Solr
+- [ ] CouchDB
 
 ### Graph Databases
 
-- [] Neo4J
+- [ ] Neo4J
 
 ## Presentation Frameworks
 
-- [] D3
+- [ ] D3
+
+## Supporting Technologies
+
+- [ ] Markdown

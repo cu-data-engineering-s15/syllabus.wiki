@@ -40,3 +40,5 @@ The categories below are just an initial set. They will definitely expand and ev
 ## Supporting Technologies
 
 - [ ] Markdown
+- [ ] Git
+- [ ] GitHub

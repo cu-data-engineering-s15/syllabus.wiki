@@ -35,7 +35,8 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ## Presentation Frameworks
 
-- [ ] D3
+- [ ] [D3](http://d3js.org/)
+- [ ] [Turf](http://turfjs.org)
 
 ## Supporting Technologies
 

@@ -40,6 +40,6 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ## Supporting Technologies
 
-- [ ] Markdown
+- [x] [Markdown](http://daringfireball.net/projects/markdown/); Dustin Taylor's [Presentation on Markdown](https://github.com/taylordusting/s15_Taylor_markdown)
 - [ ] Git
 - [ ] GitHub

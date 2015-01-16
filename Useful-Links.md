@@ -7,7 +7,12 @@ It's the [Student Pack](https://education.github.com/pack) provided by GitHub's 
 He used the [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com) to look up the Markdown code that he wanted.
 
 ### Technologies
- [Markdown Basics](https://github.com/taylordusting/s15_Taylor_markdown "Taylor's repo")
+
+#### Markdown
+
+- [Markdown Basics](https://github.com/taylordusting/s15_Taylor_markdown "Taylor's repo")
+- [iA Writer](http://www.iawriter.com/mac/ "Markdown Writing App for Mac OS X and iOS")
+  - This is the application that Will mentioned in Lecture 2. It exports to HTML and PDF and has a live preview window of what your Markdown looks like as you edit your document.
 
 #### HTTP Frameworks
 

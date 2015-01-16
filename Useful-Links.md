@@ -10,6 +10,9 @@
 
 - [Typhoeus](https://github.com/typhoeus/typhoeus): A ruby library for making HTTP requests.
 
+#### RESTful with Java:
+- [RESTful Java Tutorial] (http://www.vogella.com/tutorials/REST/article.html)
+
 ## FAQ
 
 ### Where's the *student pack* that Prof. Anderson mentioned in Lecture 2?

@@ -15,9 +15,10 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] Sinatra
 - [ ] Ruby on Rails
 - [ ] Django
+- [ ] Node / Express / [LoopBack](http://loopback.io/)
 - [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
-* https://jax-rs-spec.java.net/
-* https://jersey.java.net/
+  * https://jax-rs-spec.java.net/
+  * https://jersey.java.net/
 
 ## NoSQL
 

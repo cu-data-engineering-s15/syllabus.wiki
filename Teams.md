@@ -11,3 +11,11 @@ Use this page to keep track of the current teams in the class. Teams can change 
 Note: List your GitHub id after your name.
 
 ---
+
+### Team Awesome
+
+- Priya Sudendra: psudendra
+- Sheefali Tewari: sheefalit
+- Max Harris: mharris7190
+
+---

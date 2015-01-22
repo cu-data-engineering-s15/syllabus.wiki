@@ -22,6 +22,16 @@ In addition, talk to people in class and try to form teams face-to-face! Once yo
 
 Hope this helps!
 
+## Team Proposals
+### Soundcloud Song Collection (Proposed by Phil Leonowens)
+
+I'm writing a web service in Python using Flask that would be able to collect a database of songs from SoundCloud and view them on the page. Users would be able to modify entries to this by adding some information, perhaps reviews to the songs, but not the information gathered from the API. 
+
+Preferably seeking people willing to work in Flask, or at the least proficient in Python with a willingness to learn Flask (which isn't very hard). I already have an idea as to how I would make this happen but the project idea is tentative at this point and open to change.
+
+Contact me at (720) 470-2792
+or phle5684@colorado.edu
+
 ## Team Requests
 
 ### Dustin Taylor

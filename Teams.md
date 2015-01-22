@@ -1,5 +1,3 @@
-## Teams
-
 Use this page to keep track of the current teams in the class. Teams can change over time if needed.
 
 ---

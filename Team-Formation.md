@@ -33,12 +33,12 @@ Contact me at (720) 470-2792
 or phle5684@colorado.edu
 
 ### Bookmarks/Favorites (Java/JavaScript)
-Stripes Framework
-Jetty WebServer
-HSQLDB
-Hibernate
-JQuery
-DataTables
+*Stripes Framework
+*Jetty WebServer
+*HSQLDB
+*Hibernate
+*JQuery
+*DataTables
 
 Text: 303.378.9359
 Email: shouse@colorado.edu

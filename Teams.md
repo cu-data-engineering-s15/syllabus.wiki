@@ -28,3 +28,10 @@ Note: List your GitHub id after your name.
 - Louis BOUDDHOU: deGonzz
 
 ---
+### Team Fuzzy Potatoes
+
+- Catherine dewerd: cade4507
+- Kevin Rau: kera5075
+- Ian Moore: iamo7556
+
+---

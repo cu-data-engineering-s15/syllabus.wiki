@@ -4,7 +4,7 @@ Use this page to keep track of the current teams in the class. Teams can change 
 
 ---
 
-### Team LOTR (EXAMPLE
+### Team LOTR (EXAMPLE)
 
 - Frodo
 - Samwise

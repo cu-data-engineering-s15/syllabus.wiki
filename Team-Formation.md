@@ -23,3 +23,7 @@ In addition, talk to people in class and try to form teams face-to-face! Once yo
 Hope this helps!
 
 ## Team Requests
+
+### Dustin Taylor
+
+I'm looking to join a team. I good with Ruby, Python, Javascript, PHP and Java. I have no issues learning new frameworks as well. I'm familiar with Ruby on Rails, but again learning something new isn't a problem. My student email is Dustin.Taylor-1@colorado.edu

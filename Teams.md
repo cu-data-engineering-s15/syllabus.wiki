@@ -1,0 +1,15 @@
+## Teams
+
+Use this page to keep track of the current teams in the class. Teams can change over time if needed.
+
+---
+
+### Team LOTR (EXAMPLE
+
+- Frodo
+- Samwise
+- Gollum
+
+Note: List your GitHub id after your name.
+
+---

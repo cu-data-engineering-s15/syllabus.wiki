@@ -1,0 +1,23 @@
+## Team Formation
+
+Use this page to help create teams of 2 to 4 students. You can do this in a number of ways. One way would be to create an entry below that advertises the service you want to create. Like this:
+
+### Favorite Artist Tracker (EXAMPLE)
+
+I'm writing a web service in Javascript (using Node and Express) to keep track of a user's favorite set of artists. The service will be able to create users, add/remove artists, search for users who like the same artist, etc. If you're interested in working with me, contact me at ...
+
+---
+
+Another way would be to advertise your skills and say that you're looking for a service to work on.
+
+### Ken Anderson (EXAMPLE)
+
+I'm looking to join a team. I comfortable working on projects written in Ruby, Python, Javascript, and Java and I know how to use Sinatra, Ruby on Rails, Django, Node, and Express. If you need help, contact me at ...
+
+---
+
+In addition, talk to people in class and try to form teams face-to-face!
+
+Hope this helps!
+
+## Team Requests

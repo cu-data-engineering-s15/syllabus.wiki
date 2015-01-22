@@ -19,3 +19,12 @@ Note: List your GitHub id after your name.
 - Max Harris: mharris7190
 
 ---
+
+### Team wew :+1: 
+
+- Edward Zhu: zhued
+- Josh Fermin: joshfermin
+- Alex Campbell: Zandrr
+- Louis BOUDDHOU: deGonzz
+
+---

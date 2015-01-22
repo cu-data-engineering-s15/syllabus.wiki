@@ -20,7 +20,7 @@ I'm looking to join a team. I comfortable working on projects written in Ruby, P
 
 ---
 
-In addition, talk to people in class and try to form teams face-to-face!
+In addition, talk to people in class and try to form teams face-to-face! Once you have formed a team, head over to the Teams wiki page and create an entry that lists the name of your team and the members.
 
 Hope this helps!
 

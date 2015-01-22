@@ -20,7 +20,7 @@ Note: List your GitHub id after your name.
 
 ---
 
-### Team wew :+1: 
+### Team wew :shipit: 
 
 - Edward Zhu: zhued
 - Josh Fermin: joshfermin

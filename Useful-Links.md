@@ -1,5 +1,10 @@
 ### Technologies
 
+### Git
+
+- [.gitignore](https://www.gitignore.io)
+  - Need help creating .gitignore files? This website can help!
+
 #### Markdown
 
 - [Markdown Basics](https://github.com/taylordusting/s15_Taylor_markdown "Taylor's repo")

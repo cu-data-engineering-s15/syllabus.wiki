@@ -1,14 +1,19 @@
 ### Technologies
 
-### Git
+#### Git
 
 - [.gitignore](https://www.gitignore.io)
   - Need help creating .gitignore files? This website can help!
 
-### HTML5
+#### HTML5
 
 - [HTML5 Boilerplate](https://html5boilerplate.com)
   - Need help creating HTML5 files? This website can help!
+
+#### HTTP Frameworks
+
+- [Typhoeus](https://github.com/typhoeus/typhoeus): A ruby library for making HTTP requests.
+- [RESTful Java Tutorial] (http://www.vogella.com/tutorials/REST/article.html)
 
 #### Markdown
 
@@ -16,12 +21,12 @@
 - [iA Writer](http://www.iawriter.com/mac/ "Markdown Writing App for Mac OS X and iOS")
   - This is the application that Will mentioned in Lecture 2. It exports to HTML and PDF and has a live preview window of what your Markdown looks like as you edit your document.
 
-#### HTTP Frameworks
+#### Testing Frameworks
 
-- [Typhoeus](https://github.com/typhoeus/typhoeus): A ruby library for making HTTP requests.
+##### Javascript
 
-#### RESTful with Java:
-- [RESTful Java Tutorial] (http://www.vogella.com/tutorials/REST/article.html)
+- [Chai](http://chaijs.com/)
+- [Mocha](http://mochajs.org/)
 
 ## FAQ
 

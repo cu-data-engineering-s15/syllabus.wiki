@@ -53,3 +53,7 @@ I'm looking to join a team. I good with Ruby, Python, Javascript, PHP and Java. 
 ### William DeRaad
 
 I would like to join a team. I've worked on simple Web Servers in Java and network applications in C/C++, also familiar with PHP and Javascript. Willing to work in any language/framework. Please contact me at William.Deraad@colorado.edu
+
+### Priyanka Goyal
+
+I am looking to form/join a team. I have worked previously with Python, applications written in Java and C++. Apart from this, I am ready to work and learn something new. You can reach me at Priyanka.Goyal@Colorado.EDU

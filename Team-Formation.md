@@ -57,3 +57,7 @@ I would like to join a team. I've worked on simple Web Servers in Java and netwo
 ### Priyanka Goyal
 
 I am looking to form/join a team. I have worked previously with Python, applications written in Java and C++. Apart from this, I am ready to work and learn something new. You can reach me at Priyanka.Goyal@Colorado.EDU
+
+### Forrest Ridler
+
+I would like to work with people interested in full-stack JavaScript development.  I have a decent amount of experience working in the Mongo, Express, Angular, and Node (MEAN Stack) environment.  Let me know if this interests you!  <forrest.ridler@colorado.edu>

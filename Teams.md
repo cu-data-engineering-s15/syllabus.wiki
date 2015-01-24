@@ -40,4 +40,4 @@ Note: List your GitHub id after your name.
 - Justin McBride: dare599z
 - Tyler Bussell: TylerBussell
 - Alexia Newgord: alne4294
-- David: driabwb
+- David Baird: driabwb

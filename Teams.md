@@ -35,3 +35,9 @@ Note: List your GitHub id after your name.
 - Ian Moore: iamo7556
 
 ---
+### The Team
+
+- Justin McBride: dare599z
+- Tyler Bussell: TylerBussell
+- Alexia Newgord: alne4294
+- David: driabwb

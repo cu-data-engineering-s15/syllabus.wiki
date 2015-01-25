@@ -49,3 +49,8 @@ I am looking to form/join a team. I have worked previously with Python, applicat
 ### Forrest Ridler
 
 I would like to work with people interested in full-stack JavaScript development.  I have a decent amount of experience working in the Mongo, Express, Angular, and Node (MEAN Stack) environment.  Let me know if this interests you!  <forrest.ridler@colorado.edu>
+
+
+### Vikas Mehta
+
+I am looking to form/join a team. I have been working in software industry for 14 years, most my experience has been in C++ and relational databases. I have some experience in Java, python and no sql databases (Mongo Db, Neo 4j, Cassandra). You can contact me at mehtav@colorado.edu.

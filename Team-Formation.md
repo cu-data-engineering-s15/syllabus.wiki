@@ -53,4 +53,4 @@ I would like to work with people interested in full-stack JavaScript development
 
 ### Vikas Mehta
 
-I am looking to form/join a team. I have been working in software industry for 14 years, most my experience has been in C++ and relational databases. I have some experience in Java, python and no sql databases (Mongo Db, Neo 4j, Cassandra). You can contact me at mehtav@colorado.edu.
+I am looking to form/join a team. I have been working in the software industry for 14 years, most my experience has been in C++ and relational databases. I have some experience in Java, python and no sql databases (Mongo Db, Neo 4j, Cassandra). You can contact me at mehtav@colorado.edu.

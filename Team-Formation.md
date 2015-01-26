@@ -38,10 +38,6 @@ or phle5684@colorado.edu
 
 I'm looking to join a team. I good with Ruby, Python, Javascript, PHP and Java. I have no issues learning new frameworks as well. I'm familiar with Ruby on Rails, but again learning something new isn't a problem. My student email is Dustin.Taylor-1@colorado.edu
 
-### William DeRaad
-
-I would like to join a team. I've worked on simple Web Servers in Java and network applications in C/C++, also familiar with PHP and Javascript. Willing to work in any language/framework. Please contact me at William.Deraad@colorado.edu
-
 ### Priyanka Goyal
 
 I am looking to form/join a team. I have worked previously with Python, applications written in Java and C++. Apart from this, I am ready to work and learn something new. You can reach me at Priyanka.Goyal@Colorado.EDU

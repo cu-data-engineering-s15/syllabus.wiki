@@ -1,5 +1,13 @@
 ### Technologies
 
+#### Sharing Code
+
+- [Gists](https://gist.github.com/)
+
+#### GeoJSON
+
+- [GeoJSON](http://geojson.io/)
+
 #### Git
 
 - [.gitignore](https://www.gitignore.io)
@@ -14,6 +22,10 @@
 
 - [Typhoeus](https://github.com/typhoeus/typhoeus): A ruby library for making HTTP requests.
 - [RESTful Java Tutorial] (http://www.vogella.com/tutorials/REST/article.html)
+
+#### JSON
+
+- [jq](http://stedolan.github.io/jq/): Command Line Tool for Quickly Searching JSON Files
 
 #### Markdown
 

@@ -41,3 +41,11 @@ Note: List your GitHub id after your name.
 - Tyler Bussell: TylerBussell
 - Alexia Newgord: alne4294
 - David Baird: driabwb
+
+---
+### Pure Freaky Magic (PFM)
+
+- William DeRaad: wderaad
+- Priyanka Goyal: priyanka57
+- Brett Shouse: bshouse
+- Jonathan Song: RedRuby67

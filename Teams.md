@@ -27,6 +27,14 @@ Note: List your GitHub id after your name.
 - Alex Campbell: Zandrr
 - Louis BOUDDHOU: deGonzz
 
+
+---
+
+###\Delta Team:
+-Dan Bye: CaptainAtlas
+-Heather Witte
+-Brent Pivnik
+
 ---
 ### Team Fuzzy Potatoes
 

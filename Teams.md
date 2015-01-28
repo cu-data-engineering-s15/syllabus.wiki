@@ -25,7 +25,6 @@ Note: List your GitHub id after your name.
 - Edward Zhu: zhued
 - Josh Fermin: joshfermin
 - Alex Campbell: Zandrr
-- Louis BOUDDHOU: deGonzz
 
 
 ---

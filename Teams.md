@@ -30,7 +30,7 @@ Note: List your GitHub id after your name.
 
 ---
 
-### $\delta$ Team:
+###  Team:
 -Dan Bye: CaptainAtlas
 -Heather Witte
 -Brent Pivnik

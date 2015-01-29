@@ -38,8 +38,8 @@ Note: List your GitHub id after your name.
 ---
 ### Team Fuzzy Potatoes
 
-- Catherine dewerd: cade4507
-- Kevin Rau: kera5075
+- Catherine dewerd: catdewey
+- Kevin Rau: Kevin-Rau
 - Ian Moore: iamo7556
 
 ---

@@ -65,3 +65,10 @@ Note: List your GitHub id after your name.
 - Phillip Leonowens:
 - Daniel Matthews:
 - Sanghee Kim:
+
+### Team NAJV
+
+- ALex Tsankov: antsankov
+- Joe (Cosenza?):
+- Vikas 
+- Neil 

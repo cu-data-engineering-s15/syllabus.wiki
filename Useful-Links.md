@@ -22,6 +22,7 @@
 
 - [Typhoeus](https://github.com/typhoeus/typhoeus): A ruby library for making HTTP requests.
 - [RESTful Java Tutorial] (http://www.vogella.com/tutorials/REST/article.html)
+- [Postman: Chrome Extension](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en): A chrome extension that allows you to work with RESTful APIs right in the Chrome browser.
 
 #### JSON
 

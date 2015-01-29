@@ -32,7 +32,7 @@ Note: List your GitHub id after your name.
 ### &Delta; Team:
 
 - Dan Bye: CaptainAtlas
-- Heather Witte
+- Heather Witte: hswitte
 - Brent Pivnik
 
 ---

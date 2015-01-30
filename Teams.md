@@ -33,7 +33,7 @@ Note: List your GitHub id after your name.
 
 - Dan Bye: CaptainAtlas
 - Heather Witte: hswitte
-- Brent Pivnik
+- Brent Pivnik: brent146
 
 ---
 ### Team Fuzzy Potatoes

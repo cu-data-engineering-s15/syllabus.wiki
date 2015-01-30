@@ -8,4 +8,4 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [Recipe DB API](https://github.com/antsankov/data-engineering-HW1): A simply API for our recipe database. [Alex Tsankov](antsankov),[Vikas Mehta](CSCIBigData)
 
-- [Network API](https://github.com/Zandrr/network_api): A simple networking API.
+- [Network API](https://github.com/Zandrr/network_api): A simple networking API by Edward Zhu, Josh Fermin, Alex Campbell

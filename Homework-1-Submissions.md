@@ -6,4 +6,4 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [To-do List Web Service](https://github.com/psudendra/todolist-api): To-Do List web service created by [Priya Sudendra](https://github.com/psudendra), [Max Harris](https://github.com/mharris7190), and [Sheefali Tewari](https://github.com/SheefaliT).
 
-- [Recipe DB API](https://github.com/antsankov/data-engineering-HW1): A simply API for our recipe database. [Alex Tsankov](antsankov),
+- [Recipe DB API](https://github.com/antsankov/data-engineering-HW1): A simply API for our recipe database. [Alex Tsankov](antsankov),[Vikas Mehta](CSCIBigData)

@@ -62,7 +62,7 @@ Note: List your GitHub id after your name.
 ### Zig-Zag Zappin' Torpedos
 
 - Dustin Taylor: taylordusting
-- Phillip Leonowens:
+- Phillip Leonowens: phdrummer
 - Daniel Matthews:
 - Sanghee Kim:
 

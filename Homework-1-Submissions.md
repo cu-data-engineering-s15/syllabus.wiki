@@ -11,3 +11,5 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 - [Network API](https://github.com/Zandrr/network_api): A simple networking API by [Edward Zhu](https://github.com/zhued), [Josh Fermin](https://github.com/joshfermin), [Alex Campbell](https://github.com/Zandrr)
 
 - [Calendar Service](http://github.com/ridler/myCal): An API to manage users and their schedules by [Forrest Tagg Ridler](http://github.com/ridler)
+
+- [Fishy Movie Database](http://github.com/CaptainAtlas/data_engineering_web_service): A movie web service created by [Daniel Bye](http://github.com/CaptainAtlas), [Heather Witte](http://github.com/hswitte), [Brent Pivnik](http://github.com/brent146)

@@ -14,4 +14,4 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [Fishy Movie Database](http://github.com/CaptainAtlas/data_engineering_web_service): A movie web service created by [Daniel Bye](http://github.com/CaptainAtlas), [Heather Witte](http://github.com/hswitte), [Brent Pivnik](http://github.com/brent146)
 
-- [RESTful service API](https://github.com/phdrummer/RESTful-Service-HW1): Simple contacts service potentially for music by (Phil)[https://github.com/phdrummer], [Dustin Taylor](https://github.com/taylordusting), Daniel, [Sanghee Kim](https://github.com/sangheestyle)
+- [RESTful service API](https://github.com/phdrummer/RESTful-Service-HW1): Simple contacts service potentially for music by [Phil](https://github.com/phdrummer), [Dustin Taylor](https://github.com/taylordusting), Daniel, [Sanghee Kim](https://github.com/sangheestyle)

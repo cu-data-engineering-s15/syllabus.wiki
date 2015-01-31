@@ -19,3 +19,5 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 - [Student restful API](https://github.com/upensabnis/de-assignments/tree/development/StudentDB): Contact details of students using J2EE and mySql [Upendra Sabnis](https://github.com/upensabnis), [Piyush Sudip Patel](https://github.com/pipa0979), [Ranga Dheeraj Chinni](https://github.com/crdsrm)
 
 - [RESTful student queueing system](https://github.com/alne4294/TheTeam_Queue): An API to help tutors or LAs track students. Created by, [Justin McBride](https://github.com/dare599z), [Alexia Newgord](https://github.com/alne4294), [Tyler Bussell](https://github.com/TylerBussell), and [David Baird](https://github.com/driabwb).
+
+- [RESTful Ski Planner](https://github.com/wderaad/RESTfulSkiPlanner): A simple REST application for Ski information management created by, [Brett Shouse](https://github.com/bshouse), [William Deraad](https://github.com/wderaad), [Jonathan Song](https://github.com/RedRuby67), and [Priyanka Goyal](https://github.com/priyanka57).

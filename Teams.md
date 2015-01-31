@@ -66,6 +66,8 @@ Note: List your GitHub id after your name.
 - Daniel Matthews:
 - Sanghee Kim:
 
+---
+
 ### Team NAJV
 
 - ALex Tsankov: antsankov
@@ -73,6 +75,7 @@ Note: List your GitHub id after your name.
 - Vikas 
 - Neil Nistler: nnistler
 
+---
 
 ### Team Spartans
 

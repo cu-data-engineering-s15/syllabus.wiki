@@ -24,4 +24,4 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [Web Server](https://github.com/Kevin-Rau/WebServer): Web Server Made by, [Catherine Dewerd](https://github.com/catdewey), [Kevin Rau](https://github.com/Kevin-Rau), and [Ian Moore](https://github.com/Brefew). 
 
--[RESTful personal contacts service](https://github.com/DavidQL/restful-service-data-engineering): Created by [David Aragon](https://github.com/davidql)
+- [RESTful personal contacts service](https://github.com/DavidQL/restful-service-data-engineering): Created by [David Aragon](https://github.com/davidql)

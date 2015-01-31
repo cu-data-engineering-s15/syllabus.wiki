@@ -72,3 +72,10 @@ Note: List your GitHub id after your name.
 - Joe (Cosenza?):
 - Vikas 
 - Neil Nistler: nnistler
+
+
+### Team Spartans
+
+- Upendra Sabnis: upensabnis
+- Piyush Patel: pipa0979
+- Dheeraj Tele: crdsrm

@@ -22,4 +22,4 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [RESTful Ski Planner](https://github.com/wderaad/RESTfulSkiPlanner): A simple REST application for Ski information management created by, [Brett Shouse](https://github.com/bshouse), [William Deraad](https://github.com/wderaad), [Jonathan Song](https://github.com/RedRuby67), and [Priyanka Goyal](https://github.com/priyanka57).
 
-- [Web Server](https://github.com/Kevin-Rau/WebServer) Web Server Made by, [Catherine Dewerd](https://github.com/catdewey), [Kevin Rau](https://github.com/Kevin-Rau], and Ian Moore[https://github.com/Brefew]. 
+- [Web Server](https://github.com/Kevin-Rau/WebServer) Web Server Made by, [Catherine Dewerd](https://github.com/catdewey), [Kevin Rau](https://github.com/Kevin-Rau], and [Ian Moore](https://github.com/Brefew). 

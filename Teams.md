@@ -71,7 +71,7 @@ Note: List your GitHub id after your name.
 ### Team NAJV
 
 - ALex Tsankov: antsankov
-- Joe (Cosenza?):
+- Joe Cosenza: joco1508
 - Vikas 
 - Neil Nistler: nnistler
 

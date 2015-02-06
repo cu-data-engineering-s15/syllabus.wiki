@@ -38,6 +38,10 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [ ] Neo4J
 
+### Processing Frameworks
+
+- [X] Hadoop && Map-Reduce: [Alex Campbell](https://github.com/Zandrr)
+
 ## Presentation Frameworks
 
 - [ ] [D3](http://d3js.org/)
@@ -47,4 +51,4 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [x] [Markdown](http://daringfireball.net/projects/markdown/); Dustin Taylor's [Presentation on Markdown](https://github.com/taylordusting/s15_Taylor_markdown)
 - [ ] Git
-- [ ] GitHub
+- [x] GitHub [intro to github](https://speakerdeck.com/zandrr/intro-to-github) - Alex Campbell

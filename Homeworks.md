@@ -24,7 +24,7 @@ Homework 2 will consist of several stages.
 
 ### Scan Repositories
 
-Scan the available repos and identify four that you want to review. Look carefully at the issues associated with those repos. If you see at least four **evaluation issues** then look for another repo that has less than four evaluation issues associated with them.
+Scan the available repos and identify four that you want to review. (Note: You’re not allowed to evaluate your own web service! :smiley:) Look carefully at the issues associated with those repos. If you see at least four **evaluation issues** then look for another repo that has less than four evaluation issues associated with them.
 
 ### Reserve Repositories
 
@@ -32,6 +32,20 @@ To reserve a repo for your use in this homework, create an issue with the title 
 
 In the initial text of that issue, simply state that you will be creating an evaluation of this repository.
 
-### Clone Repositories
+### Download Repositories
 
-**_STILL EDITING_**
+Next, download each of the repositories using the *Download ZIP* option that GitHub provides to download the most recent version of the repo’s files as a .zip file. Unpack the .zip file and start reviewing the files. Read the README. Examine the source code and the tests. Try to run the web service if possible.
+
+### Write your Evaluation
+
+Return to the issues you created before and fill them out with your evaluation of each service. You can write the evaluation in one big post or split it across multiple posts (all in the same issue of course), whatever feels best to you. If you want to praise something the authors did, then do so! If you want to criticize something, you can do that too but be constructive in your criticism and make the critique in the knowledge that many people here are writing RESTful services for the very first time.
+
+### (Optional) Make a Pull Request
+
+If you found a bug in one of the repositories that you reviewed or you have a simple enhancement you would like to suggest, you can optionally [fork the repository](https://help.github.com/articles/fork-a-repo/), create a branch, make your changes in the branch, commit the changes (on the branch in your forked repository) and then [create a pull request](https://help.github.com/articles/using-pull-requests/) to report your suggestion/changes back to the original team.
+
+If the team likes your suggestions, they may decide to merge them into their original repo.
+
+### Logistics
+
+Your four evaluations need to be completed (as issues on four separate repositories) by 11:59 PM on Friday, February 13th. If you have questions, send them to Prof. Anderson.

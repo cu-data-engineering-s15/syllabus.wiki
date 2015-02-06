@@ -31,7 +31,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [ ] MongoDB: 
   * [ ] Overview (Consistency, Availability, Transactions, Scaling) & Basic Queries: Vikas Mehta
-- [ ] Solr
+- [X] Solr: [Alexander Tsankov](https://github.com/antsankov)
 - [ ] CouchDB
 
 ### Graph Databases

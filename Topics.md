@@ -29,7 +29,8 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ### Document Stores
 
-- [ ] MongoDB: Vikas Mehta (1. Overview - Consistency, Availability, Transactions, Scaling. 2. Basic Queries)
+- [ ] MongoDB: 
+  * [ ] Overview (Consistency, Availability, Transactions, Scaling) & Basic Queries: Vikas Mehta
 - [ ] Solr
 - [ ] CouchDB
 

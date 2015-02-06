@@ -28,4 +28,10 @@ Scan the available repos and identify four that you want to review. Look careful
 
 ### Reserve Repositories
 
+To reserve a repo for your use in this homework, create an issue with the title “[FIRST_NAME LASTNAME]’s Evaluation”; for example “Ken Anderson’s Evaluation”.
+
+In the initial text of that issue, simply state that you will be creating an evaluation of this repository.
+
+### Clone Repositories
+
 **_STILL EDITING_**

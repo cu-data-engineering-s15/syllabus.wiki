@@ -34,6 +34,10 @@
 - [iA Writer](http://www.iawriter.com/mac/ "Markdown Writing App for Mac OS X and iOS")
   - This is the application that Will mentioned in Lecture 2. It exports to HTML and PDF and has a live preview window of what your Markdown looks like as you edit your document.
 
+#### Open Data Websites
+
+- [Colorado Data Engine](http://codataengine.org)
+
 #### Testing Frameworks
 
 ##### Javascript

@@ -3,6 +3,7 @@
 #### Sharing Code
 
 - [Gists](https://gist.github.com/)
+  - [Understanding Javascript's This Variable](https://gist.github.com/kenbod/be0c9ce0a79bcd342465)
 
 #### GeoJSON
 

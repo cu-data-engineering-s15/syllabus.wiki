@@ -24,7 +24,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ### Columnar Data Stores
 
-- [ ] Cassandra
+- [ ] Cassandra - Sheefali Tewari
 - [ ] Hbase
 
 ### Document Stores

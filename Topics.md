@@ -13,7 +13,7 @@ The categories below are just an initial set. They will definitely expand and ev
 #### Server Side
 
 - [ ] Sinatra
-- [ ] Ruby on Rails
+- [ ] Ruby on Rails - Piyush Patel
 - [ ] Django
 - [ ] Node / Express / [LoopBack](http://loopback.io/)
 - [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:

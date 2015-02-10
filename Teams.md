@@ -82,3 +82,10 @@ Note: List your GitHub id after your name.
 - Upendra Sabnis: upensabnis
 - Piyush Patel: pipa0979
 - Dheeraj Tele: crdsrm
+
+---
+
+### Team Gorillaz
+
+- Nathan Lapinski: nathan-lapinski
+- Louis Boudhhou: deGonzz

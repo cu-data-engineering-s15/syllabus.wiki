@@ -36,7 +36,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ### Graph Databases
 
-- [ ] Neo4J
+- [X] Neo4J: [Priyanka Goyal] (https://github.com/priyanka57)
 
 ### Processing Frameworks
 

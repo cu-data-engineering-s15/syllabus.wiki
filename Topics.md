@@ -44,7 +44,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ## Presentation Frameworks
 
-- [ ] [D3](http://d3js.org/)
+- [X] [D3](http://d3js.org/)[Dheeraj Chinni Ranga] (https://github.com/crdsrm)
 - [ ] [Turf](http://turfjs.org)
 
 ## Supporting Technologies

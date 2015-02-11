@@ -14,7 +14,7 @@ Please "submit" your homework 1 by adding a link to the Github repository that c
 
 - [RESTful service API](https://github.com/phdrummer/RESTful-Service-HW1): Simple contacts service potentially for music by [Phil](https://github.com/phdrummer), [Dustin Taylor](https://github.com/taylordusting), [Daniel Matthews](https://github.com/Dan-Matthews19), [Sanghee Kim](https://github.com/sangheestyle)
 
-- [Student restful API](https://github.com/upensabnis/de-assignments/tree/development): Contact details of students using J2EE and mySql [Upendra Sabnis](https://github.com/upensabnis), [Piyush Sudip Patel](https://github.com/pipa0979), [Ranga Dheeraj Chinni](https://github.com/crdsrm)
+- [Student restful API](https://github.com/upensabnis/de-assignments/tree/master): Contact details of students using J2EE and mySql [Upendra Sabnis](https://github.com/upensabnis), [Piyush Sudip Patel](https://github.com/pipa0979), [Ranga Dheeraj Chinni](https://github.com/crdsrm)
 
 - [RESTful student queueing system](https://github.com/alne4294/TheTeam_Queue): An API to help tutors or LAs track students. Created by, [Justin McBride](https://github.com/dare599z), [Alexia Newgord](https://github.com/alne4294), [Tyler Bussell](https://github.com/TylerBussell), and [David Baird](https://github.com/driabwb).
 

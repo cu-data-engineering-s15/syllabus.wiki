@@ -9,7 +9,7 @@ The categories below are just an initial set. They will definitely expand and ev
 #### Client Side
 
 - [ ] AngularJS
-- [x] React
+- [ ] React [David Aragon](https://github.com/davidql)
 
 #### Server Side
 

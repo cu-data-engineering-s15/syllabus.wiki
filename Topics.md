@@ -9,6 +9,7 @@ The categories below are just an initial set. They will definitely expand and ev
 #### Client Side
 
 - [ ] AngularJS
+- [ ] React
 
 #### Server Side
 

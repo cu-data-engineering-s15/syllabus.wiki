@@ -43,6 +43,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ### Processing Frameworks
 
 - [X] Hadoop && Map-Reduce: [Alex Campbell](https://github.com/Zandrr)
+- [X] Distributed Stream Processing System Architecture / Senior Project Overview: [Forrest Ridler](https://github.com/ridler)
 
 ## Presentation Frameworks
 

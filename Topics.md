@@ -53,5 +53,5 @@ The categories below are just an initial set. They will definitely expand and ev
 ## Supporting Technologies
 
 - [x] [Markdown](http://daringfireball.net/projects/markdown/); Dustin Taylor's [Presentation on Markdown](https://github.com/taylordusting/s15_Taylor_markdown)
-- [ ] Git
+- [x] Git [Intro to Git](https://github.com/driabwb/S15_Baird_Data_Lecture_Notes/blob/master/Presentations/Presentation.md) - David Baird
 - [x] GitHub [intro to github](https://speakerdeck.com/zandrr/intro-to-github) - Alex Campbell

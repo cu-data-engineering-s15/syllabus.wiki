@@ -2,6 +2,13 @@ I will be keeping track of Homework assignments (big and small) for the seminar 
 
 ## Homework 3: Make a Contribution to the Twitter Data Collection Framework
 
+Homework 3 will provide you with experience in adding functionality to an existing software framework&mdash;in this case the [Twitter Data Collection Framework](https://github.com/cu-data-engineering-s15/twitter_framework) presented in [Lecture 11](http://cu-data-engineering-s15.github.io/lecture_11/)&mdash;and with making pull requests in Github.
+
+The first thing you must do for this assignment is to fork the Twitter Data Collection Framework. Use the instructions presented in this article: [Fork a Repo](https://help.github.com/articles/fork-a-repo/); each time that article says <q>octocat/Spoon-Knife,</q> substitute the Twitter Data Collection Framework instead. (Although, you should definitely practice forking a repository with the **octocat/Spoon-Knife** repository to get some practice with the concept.) Be sure to follow [step 3](https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository) of these instructions, such that you can keep your copy of the Twitter Data Collection Framework in sync with the original.
+
+To do that, you will follow the instructions contained in this article: [Syncing a fork](https://help.github.com/articles/syncing-a-fork/). You will need to do this several times during the course of this homework assignment since your fellow students will be submitting changes to the original framework via pull requests and you will need to ensure you have the latest changes before submitting your own pull request. In addition, I might continue to make changes to the framework in my role as the original author. Note: you will be working in a topic branch on your forked repository. The instructions for [syncing a fork](https://help.github.com/articles/syncing-a-fork/) demonstrate merging changes into the master branch. You will instead merge changes into your topic branch. You can do that by replacing the step at that page that says `git checkout master` with a command that says `get checkout <topic_branch_name>`; that will ensure that your topic branch stays up-to-date.
+
+_**Prof. Anderson is still working on this problem description. Stay tuned.**_
 
 
 ## Homework 2: Review Four Web Services

@@ -22,13 +22,21 @@ This command simultaneously creates the branch and checks it out. You're now rea
 
 ### Make Your Changes
 
+Now, you must work on the framework and make a change to it. The most straightforward change is to look for a new Twitter endpoint to support. You can find the list of endpoints at the documentation page for [Twitter's REST API](https://dev.twitter.com/rest/public). Scan this list, read the documentation, and make your selection. Once you have identified an endpoint that you would like to support, send it to Prof. Anderson to claim it. Prof. Anderson will create a page on the wiki to keep track of the currently claimed endpoints. You will need to consult that list to make sure you pick an endpoint that has not yet been claimed. Your endpoint will exist as a new class in the **requests** directory of the framework. You will show that the endpoint has been implemented successfully by creating a new command line application in the **apps** directory of the framework that makes use of your endpoint.
+
+As you work on your changes, let this be your motto: _**Commit early, commit often!**_ Do not be afraid in making changes to the framework. You have your own copy of the repo to work with, so no need to worry about breaking anything and you have git to allow you to explore freely and always be able to roll back to a stable commit. As you get something to work, commit. As you add a new method, commit. Get in the habit of making small changes, testing them, and then committing them. The freedom this style of development gives you as a developer is transforming.
+
+Note: adding support for a new endpoint is just one type of change you can make for this assignment. If you are interested in modifying the framework in some other way, please send a message to Prof. Anderson to describe your change and receive approval. If you have any questions about this section of Homework 3, contact Prof. Anderson early to get them answered!
+
 ### Create a Pull Request
+
+Once you have a) finished making your changes to the framework&mdash;with at least one additional request type implemented and one additional command-line app implemented&mdash; and b) synced your repository one last time with the original, and c) pushed your changes to your copy of the forked repo on Github (i.e. `git push`) you're ready to make a pull request. To do this, you will follow the instructions at this document: [Using pull requests](https://help.github.com/articles/using-pull-requests/). The base branch of your pull request will be the master branch of the [original repo](https://github.com/cu-data-engineering-s15/twitter_framework). The head branch will be your topic branch in your repo.
+
+Once you have created your pull request, Prof. Anderson will be notified and he will review your changes. He may ask you to make a few changes which will require you to update your topic branch and push those changes to your repo on GitHub (which will then automatically update your pull request). When Prof. Anderson is satisfied with your changes, he will then pull them into the official repository and your work on Homework 3 will be done.
 
 ### Logistics
 
-
-_**Prof. Anderson is still working on this problem description. Stay tuned.**_
-
+You must initiate your pull request by 11:59 PM on Wednesday, March 4th. If you have ANY questions on the existing framework or on how to do something with the Ruby programming language, send them to Prof. Anderson right away. He will answer them as quickly as possible (typically by posting code you can use in Gists). This assignment is NOT about your knowledge of the ruby programming language; instead it is meant to give you experience implementing client-side code of professionally-developed web services (in this case, Twitter's REST API) and working with pull requests on Github.
 
 ## Homework 2: Review Four Web Services
 

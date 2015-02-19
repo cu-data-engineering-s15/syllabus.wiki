@@ -1,0 +1,1 @@
+**Dan Matthews claim endpoint**: GET statuses/retweets/:id

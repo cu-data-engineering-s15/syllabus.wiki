@@ -5,3 +5,5 @@
 **Brett Shouse claim endpoint**: GET trends/place
 
 **William DeRaad claim endpoint**: GET trends/closest
+
+**David Baird claims endpoint**: GET users/suggestions

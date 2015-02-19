@@ -3,3 +3,5 @@
 **David Aragon claim endpoint**: GET lists/members
 
 **Brett Shouse claim endpoint**: GET trends/place
+
+**William DeRaad claim endpoint**: GET trends/closest

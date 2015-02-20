@@ -9,3 +9,5 @@
 **David Baird claims endpoint**: GET users/suggestions
 
 **Josh Fermin claim endpoint**: GET favorites/list
+
+**Josh Fermin claim endpoint**: GET statuses/user_timeline

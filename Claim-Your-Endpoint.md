@@ -10,4 +10,4 @@
 
 **Josh Fermin claim endpoint**: GET favorites/list
 
-**Josh Fermin claim endpoint**: GET statuses/user_timeline
+**Justin McBride claim endpoint**: GET statuses/user_timeline

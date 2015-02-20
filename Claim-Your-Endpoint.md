@@ -8,4 +8,4 @@
 
 **David Baird claims endpoint**: GET users/suggestions
 
-**Dan Bye claim endpoint**: GET favorites/list
+**Josh Fermin claim endpoint**: GET favorites/list

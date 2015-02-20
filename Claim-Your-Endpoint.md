@@ -7,3 +7,5 @@
 **William DeRaad claim endpoint**: GET trends/closest
 
 **David Baird claims endpoint**: GET users/suggestions
+
+**Dan Bye claim endpoint**: GET favorites/list

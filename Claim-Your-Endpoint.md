@@ -11,3 +11,5 @@
 **Josh Fermin claim endpoint**: GET favorites/list
 
 **Justin McBride claim endpoint**: GET statuses/user_timeline
+
+**Alex Campbell claim endpoint**: GET geo/search

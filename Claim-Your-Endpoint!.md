@@ -16,3 +16,4 @@ Endpoints Claimed:
 - /friendships/destroy: Alexander Tsankov
 - /lists/members: David Aragon
 - /favorites/list: Dan Bye
+- /statuses/mentions_timeline: Edward Zhu

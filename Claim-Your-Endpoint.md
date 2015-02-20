@@ -12,4 +12,4 @@
 
 **Justin McBride claim endpoint**: GET statuses/user_timeline
 
-**Alex Campbell claim endpoint**: POST statuses/update
+**Alex Campbell claim endpoint**: GET account/settings

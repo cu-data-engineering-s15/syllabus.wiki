@@ -13,3 +13,5 @@
 **Justin McBride claim endpoint**: GET statuses/user_timeline
 
 **Alex Campbell claim endpoint**: GET users/show
+
+**Edward Zhu claim endpoint**: GET statuses/mentions_timeline

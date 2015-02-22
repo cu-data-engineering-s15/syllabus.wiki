@@ -15,3 +15,5 @@
 **Alex Campbell claim endpoint**: GET users/show
 
 **Edward Zhu claim endpoint**: GET statuses/mentions_timeline
+
+**Alex Tsankov claim endpoint**: POST /friendships/destroy

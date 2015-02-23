@@ -17,4 +17,4 @@ Endpoints Claimed:
 - /lists/members: David Aragon
 - /favorites/list: Dan Bye
 - /statuses/mentions_timeline: Edward Zhu
-- /trends/closest : Upendra Sabnis
+- /geo/search : Upendra Sabnis

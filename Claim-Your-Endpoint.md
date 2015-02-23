@@ -18,4 +18,4 @@
 
 **Alex Tsankov claim endpoint**: POST /friendships/destroy
 
-**Upendra Sabnis claim endpoint**: GET /geo/search
+**Upendra Sabnis claim endpoint**: GET geo/search

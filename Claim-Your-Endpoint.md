@@ -17,3 +17,5 @@
 **Edward Zhu claim endpoint**: GET statuses/mentions_timeline
 
 **Alex Tsankov claim endpoint**: POST /friendships/destroy
+
+**Upendra Sabnis claim endpoint**: GET /geo/search

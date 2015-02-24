@@ -18,3 +18,4 @@ Endpoints Claimed:
 - /favorites/list: Dan Bye
 - /statuses/mentions_timeline: Edward Zhu
 - /geo/search : Upendra Sabnis
+- /statuses/oembed : Forrest Ridler

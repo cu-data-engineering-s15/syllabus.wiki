@@ -19,3 +19,5 @@
 **Alex Tsankov claim endpoint**: POST /friendships/destroy
 
 **Upendra Sabnis claim endpoint**: GET geo/search
+
+**Forrest Ridler claim endpoint**: GET statuses/oembed

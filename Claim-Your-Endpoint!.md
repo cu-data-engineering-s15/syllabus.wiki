@@ -21,3 +21,4 @@ Endpoints Claimed:
 - /statuses/oembed : Forrest Ridler
 - /blocks/ids: Jonathan Song
 - /followers/ids: Sheefali Tewari
+- /followers/list: Priya Sudendra

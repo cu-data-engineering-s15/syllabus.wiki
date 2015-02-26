@@ -24,4 +24,6 @@
 
 **Sheefali Tewari claim endpoint**: GET statuses/retweets/:id
 
+**Catherine dewerd claim endpoint**: GET saved_searches/show/:id
+
 **Priya Sudendra claim endpoint**: GET followers/list

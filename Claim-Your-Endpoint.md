@@ -21,3 +21,5 @@
 **Upendra Sabnis claim endpoint**: GET geo/search
 
 **Forrest Ridler claim endpoint**: GET statuses/oembed
+
+**Sheefali Tewari claim endpoint**: Get followers/ids

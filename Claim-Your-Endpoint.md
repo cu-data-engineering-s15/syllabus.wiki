@@ -29,3 +29,5 @@
 **Catherine dewerd claim endpoint**: GET saved_searches/show/:id
 
 **Priya Sudendra claim endpoint**: GET followers/list
+
+**Neil Nistler claim endpoint**: GET friends/list

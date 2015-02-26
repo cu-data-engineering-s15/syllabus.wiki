@@ -12,7 +12,7 @@
 
 **Justin McBride claim endpoint**: GET statuses/user_timeline
 
-**Dustin Taylor claim endpoint**: GET statuses/home_timeline
+**Dustin Taylor claim endpoint**: GET account/settings
 
 **Alex Campbell claim endpoint**: GET users/show
 

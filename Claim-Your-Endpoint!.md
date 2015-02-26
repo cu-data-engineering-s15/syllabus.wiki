@@ -20,5 +20,5 @@ Endpoints Claimed:
 - /geo/search : Upendra Sabnis
 - /statuses/oembed : Forrest Ridler
 - /blocks/ids: Jonathan Song
-- /followers/ids: Sheefali Tewari
+- /statuses/retweets/:id: Sheefali Tewari
 - /followers/list: Priya Sudendra

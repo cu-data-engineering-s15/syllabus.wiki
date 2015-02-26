@@ -22,6 +22,6 @@
 
 **Forrest Ridler claim endpoint**: GET statuses/oembed
 
-**Sheefali Tewari claim endpoint**: Get followers/ids
+**Sheefali Tewari claim endpoint**: GET statuses/retweets/:id
 
 **Priya Sudendra claim endpoint**: GET followers/list

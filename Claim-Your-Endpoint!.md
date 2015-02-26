@@ -22,3 +22,4 @@ Endpoints Claimed:
 - /blocks/ids: Jonathan Song
 - /statuses/retweets/:id : Sheefali Tewari
 - /followers/list: Priya Sudendra
+- /users/show: Alex Campbell

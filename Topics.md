@@ -25,6 +25,12 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ## NoSQL
 
+### Key-Value Stores
+
+- [ ] [Redis](http://redis.io)
+- [ ] [Riak](http://basho.com/riak/)
+- [ ] [Memchached](http://www.memcached.org)
+
 ### Columnar Data Stores
 
 - [ ] Cassandra - [Sheefali Tewari](https://github.com/sheefalit)
@@ -35,14 +41,21 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] MongoDB: 
   * [ ] Overview (Consistency, Availability, Transactions, Scaling) & Basic Queries: Vikas Mehta
 - [X] Solr: [Alexander Tsankov](https://github.com/antsankov)
-- [ ] CouchDB
+- [ ] [CouchDB 1.X](http://couchdb.apache.org)
+- [ ] [CouchDB 2.X](https://couchdb.apache.org/developer-preview/2.0/)
+- [ ] [Solr](https://lucene.apache.org/solr/)
+- [ ] [ElasticSearch](http://www.elasticsearch.org)
+- [ ] [Couchbase](http://www.couchbase.com)
 
 ### Graph Databases
 
 - [X] Neo4J: [Priyanka Goyal] (https://github.com/priyanka57)
+- [ ] Advanced Cypher (Neo4J's Query Language)
+- [ ] [Titan](https://thinkaurelius.github.io/titan/)
 
 ### Processing Frameworks
 
+- [ ] [Spark](http://spark.apache.org)
 - [X] Hadoop && Map-Reduce: [Alex Campbell](https://github.com/Zandrr)
 - [X] Distributed Stream Processing System Architecture / Senior Project Overview: [Forrest Ridler](https://github.com/ridler)
 
@@ -50,6 +63,16 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [X] [D3](http://d3js.org/)  [Dheeraj Chinni Ranga] (https://github.com/crdsrm)
 - [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
+
+## Virtualization Technologies
+
+- [ ] [Docker](https://www.docker.com)
+- [ ] [Fig](http://www.fig.sh/index.html)
+
+## Cloud Computing
+
+- [ ] [Amazon Web Services](https://aws.amazon.com)
+- [ ] [Google Cloud Platform](https://cloud.google.com)
 
 ## Supporting Technologies
 

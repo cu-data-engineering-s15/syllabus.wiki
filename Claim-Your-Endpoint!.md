@@ -15,7 +15,7 @@ Endpoints Claimed:
 
 - /friendships/destroy: Alexander Tsankov
 - /lists/members: David Aragon
-- /favorites/list: Dan Bye
+- /favorites/list: Josh Fermin
 - /statuses/mentions_timeline: Edward Zhu
 - /geo/search : Upendra Sabnis
 - /statuses/oembed : Forrest Ridler

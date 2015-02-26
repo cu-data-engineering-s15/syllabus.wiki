@@ -51,7 +51,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [X] Neo4J: [Priyanka Goyal] (https://github.com/priyanka57)
 - [ ] Advanced Cypher (Neo4J's Query Language)
-- [X] [Titan:](https://thinkaurelius.github.io/titan/ [Dan Bye](https://github.com/CaptainAtlas)
+- [X] [Titan:](https://thinkaurelius.github.io/titan/) [Dan Bye](https://github.com/CaptainAtlas)
 
 ### Processing Frameworks
 

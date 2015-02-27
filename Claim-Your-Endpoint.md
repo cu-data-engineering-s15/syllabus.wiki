@@ -33,3 +33,5 @@
 **Priya Sudendra claim endpoint**: GET followers/list
 
 **Neil Nistler claim endpoint**: GET friends/list
+
+**Alexia Newgord claim endpoint**: GET account/settings

@@ -24,3 +24,4 @@ Endpoints Claimed:
 - /followers/list: Priya Sudendra
 - /users/show: Alex Campbell
 - /users/lookup: Dheeraj Chinni Ranga
+-/friendships/show: Priyanka Goyal

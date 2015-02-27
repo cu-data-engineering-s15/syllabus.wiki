@@ -23,3 +23,4 @@ Endpoints Claimed:
 - /statuses/retweets/:id : Sheefali Tewari
 - /followers/list: Priya Sudendra
 - /users/show: Alex Campbell
+- /users/lookup: Dheeraj Chinni Ranga

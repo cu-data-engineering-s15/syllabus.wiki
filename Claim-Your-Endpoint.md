@@ -34,4 +34,4 @@
 
 **Neil Nistler claim endpoint**: GET friends/list
 
-**Alexia Newgord claim endpoint**: GET account/settings
+**Alexia Newgord claim endpoint**: GET lists/subscriptions

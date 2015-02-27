@@ -16,7 +16,6 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [ ] Sinatra
 - [ ] Ruby on Rails - [Piyush Patel](https://github.com/pipa0979)
-- [ ] Flask - [Alexia Newgord](https://github.com/alne4294)
 - [ ] Django
 - [ ] Node / Express / [LoopBack](http://loopback.io/)
 - [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
@@ -62,6 +61,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ## Presentation Frameworks
 
 - [X] [D3](http://d3js.org/)  [Dheeraj Chinni Ranga] (https://github.com/crdsrm)
+- [X] [Leaflet](http://leafletjs.com/) [Alexia Newgord](https://github.com/alne4294)
 - [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
 
 ## Virtualization Technologies

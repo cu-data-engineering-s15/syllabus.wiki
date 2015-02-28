@@ -29,16 +29,14 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/geo/search|Upendra Sabnis|
 |/lists/subscriptions|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
+|/trends/available|Dheeraj Chinni Ranga|
 |/trends/closest|William DeRaad|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
-|/trends/available|Dheeraj Chinni Ranga|
-
 
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|
 |:-:|:-:|:-:|
 |/statuses/user_timeline|Justin McBride|Already implemented by Prof. Anderson|
-|/users/lookup|Dheeraj Chinni Ranga|Already implemented by Max Harris|
 |/statuses/retweets/:id|&nbsp;|Claimed by both Sheefali Tewari and Dan Matthews|

@@ -13,6 +13,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 - /statuses/oembed
 - /statuses/sample
 - /statuses/user_timeline
+- /statuses/retweeters/ids
 - /trends/place
 - /users/lookup
 
@@ -33,10 +34,11 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/trends/closest|William DeRaad|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
+|/statuses/retweeters/ids|Sheefali Tewari|
 
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|
 |:-:|:-:|:-:|
 |/statuses/user_timeline|Justin McBride|Already implemented by Prof. Anderson|
-|/statuses/retweets/:id|&nbsp;|Claimed by both Sheefali Tewari and Dan Matthews|
+|/statuses/retweets/:id|&nbsp;|Claimed by Dan Matthews|

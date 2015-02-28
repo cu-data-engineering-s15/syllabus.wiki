@@ -1,6 +1,6 @@
 Use this page to claim your Twitter Endpoint for Homework 3.
 
-Endpoints already implemented:
+## Endpoints already implemented
 
 - /application/rate_limit_status
 - /favorites/list
@@ -16,38 +16,27 @@ Endpoints already implemented:
 - /trends/place
 - /users/lookup
 
-Endpoints Claimed:
+## Endpoints Claimed:
 
 |Endpoint|Student|
 |:-:|:-:|
 |/account/settings|Dustin Taylor|
 |/blocks/ids|Jonathan Song|
 |/followers/list|Priya Sudendra|
+|/friends/list|Neil Nistler|
 |/friendships/destroy|Alexander Tsankov|
 |/friendships/show|Priyanka Goyal|
 |/geo/search|Upendra Sabnis|
-|/statuses/retweets/:id|Sheefali Tewari|
+|/lists/subscriptions|Alexia Newgord|
+|/saved_searches/show/:id|Catherine Dewerd|
+|/trends/closest|William DeRaad|
 |/users/show|Alex Campbell|
+|/users/suggestions|David Baird|
 
-Conflicts:
+## Conflicts:
 
-- /statuses/user_timeline Justin McBride (already implemented by Prof. Anderson)
-- /users/lookup: Dheeraj Chinni Ranga (already implemented by Max Harris)
-
-**_STILL WORKING ON THIS PAGE_**
-
-Dan Matthews claim endpoint: GET statuses/retweets/:id
-
-William DeRaad claim endpoint: GET trends/closest
-
-David Baird claims endpoint: GET users/suggestions
-
-Upendra Sabnis claim endpoint: GET geo/search
-
-Catherine dewerd claim endpoint: GET saved_searches/show/:id
-
-Priya Sudendra claim endpoint: GET followers/list
-
-Neil Nistler claim endpoint: GET friends/list
-
-Alexia Newgord claim endpoint: GET lists/subscriptions
+|Endpoint|Student(s)|Problem|
+|:-:|:-:|:-:|
+|/statuses/user_timeline|Justin McBride|Already implemented by Prof. Anderson|
+|/users/lookup|Dheeraj Chinni Ranga|Already implemented by Max Harris|
+|/statuses/retweets/:id|&nbsp;|Claimed by both Sheefali Tewari and Dan Matthews|

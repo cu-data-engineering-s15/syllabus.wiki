@@ -32,6 +32,8 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/trends/closest|William DeRaad|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
+|/trends/available|Dheeraj Chinni Ranga|
+
 
 ## Conflicts:
 

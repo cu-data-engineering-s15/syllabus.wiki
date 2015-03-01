@@ -23,6 +23,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |:-:|:-:|
 |/account/settings|Dustin Taylor|
 |/blocks/ids|Jonathan Song|
+|/blocks/list|Ian Moore|
 |/followers/list|Priya Sudendra|
 |/friends/list|Neil Nistler|
 |/friendships/destroy|Alexander Tsankov|
@@ -30,6 +31,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/friendships/show|Priyanka Goyal|
 |/geo/search|Upendra Sabnis|
 |/help/privacy|Piyush Sudip Patel|
+|/lists/members/show|Nate Lapinski|
 |/lists/subscriptions|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
 |/statuses/retweeters/ids|Sheefali Tewari|

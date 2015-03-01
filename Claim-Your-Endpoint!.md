@@ -29,18 +29,19 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/friendships/lookup|Louis Bouddhou|
 |/friendships/show|Priyanka Goyal|
 |/geo/search|Upendra Sabnis|
+|/help/privacy|Piyush Sudip Patel|
 |/lists/subscriptions|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
+|/statuses/retweeters/ids|Sheefali Tewari|
+|/statuses/retweets/:id|Dan Matthews|
 |/trends/available|Dheeraj Chinni Ranga|
 |/trends/closest|William DeRaad|
+|/users/profile_banner|Kevin Rau|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
-|/statuses/retweeters/ids|Sheefali Tewari|
-|/help/privacy|Piyush Sudip Patel|
-|/users/profile_banner|Kevin Rau|
+
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|
 |:-:|:-:|:-:|
 |/statuses/user_timeline|Justin McBride|Already implemented by Prof. Anderson|
-|/statuses/retweets/:id|&nbsp;|Claimed by Dan Matthews|

@@ -26,6 +26,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/followers/list|Priya Sudendra|
 |/friends/list|Neil Nistler|
 |/friendships/destroy|Alexander Tsankov|
+|/friendships/lookup|Louis Bouddhou|
 |/friendships/show|Priyanka Goyal|
 |/geo/search|Upendra Sabnis|
 |/lists/subscriptions|Alexia Newgord|

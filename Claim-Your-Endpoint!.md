@@ -36,6 +36,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/suggestions|David Baird|
 |/statuses/retweeters/ids|Sheefali Tewari|
 |/help/privacy|Piyush Sudip Patel|
+|/users/profile_banner|Kevin Rau|
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|

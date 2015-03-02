@@ -41,9 +41,10 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/profile_banner|Kevin Rau|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
+|/lists/memberships|Justin McBride|
 
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|
 |:-:|:-:|:-:|
-|/statuses/user_timeline|Justin McBride|Already implemented by Prof. Anderson|
+

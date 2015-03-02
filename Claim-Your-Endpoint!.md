@@ -31,6 +31,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/friendships/show|Priyanka Goyal|
 |/geo/search|Upendra Sabnis|
 |/help/privacy|Piyush Sudip Patel|
+|/help/languages|Heather Witte|
 |/lists/members/show|Nate Lapinski|
 |/lists/subscribers|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
@@ -42,6 +43,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
 |/lists/memberships|Justin McBride|
+
 
 ## Conflicts:
 

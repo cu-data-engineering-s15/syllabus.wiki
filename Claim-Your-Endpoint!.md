@@ -39,7 +39,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/lists/subscribers|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
 |/statuses/retweeters/ids|Sheefali Tewari|
-|/statuses/retweets/:id|Dan Matthews|
+|/statuses/show/:id|Dan Matthews|
 |/statuses/home_timeline/|Dan Bye|
 |/trends/available|Dheeraj Chinni Ranga|
 |/trends/closest|William DeRaad|

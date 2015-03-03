@@ -33,6 +33,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/help/privacy|Piyush Sudip Patel|
 |/help/languages|Heather Witte|
 |/lists/members/show|Nate Lapinski|
+|/lists/ownerships|Tyler Bussell|
 |/lists/subscribers|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
 |/statuses/retweeters/ids|Sheefali Tewari|
@@ -44,7 +45,6 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
 |/lists/memberships|Justin McBride|
-|/lists/ownerships|Tyler Bussell|
 |/geo/reverse_geocod|Vikas Mehta|
 
 

@@ -29,10 +29,12 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/friendships/destroy|Alexander Tsankov|
 |/friendships/lookup|Louis Bouddhou|
 |/friendships/show|Priyanka Goyal|
+|/geo/reverse_geocod|Vikas Mehta|
 |/geo/search|Upendra Sabnis|
 |/help/privacy|Piyush Sudip Patel|
 |/help/languages|Heather Witte|
 |/lists/members/show|Nate Lapinski|
+|/lists/memberships|Justin McBride|
 |/lists/ownerships|Tyler Bussell|
 |/lists/subscribers|Alexia Newgord|
 |/saved_searches/show/:id|Catherine Dewerd|
@@ -44,8 +46,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/profile_banner|Kevin Rau|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
-|/lists/memberships|Justin McBride|
-|/geo/reverse_geocod|Vikas Mehta|
+
 
 
 ## Conflicts:

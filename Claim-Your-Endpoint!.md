@@ -45,10 +45,10 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/suggestions|David Baird|
 |/lists/memberships|Justin McBride|
 |/lists/ownerships|Tyler Bussell|
+|/geo/reverse_geocod|Vikas Mehta|
 
 
 ## Conflicts:
 
 |Endpoint|Student(s)|Problem|
 |:-:|:-:|:-:|
-

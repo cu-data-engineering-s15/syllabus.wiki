@@ -63,6 +63,7 @@ The categories below are just an initial set. They will definitely expand and ev
 - [X] [D3](http://d3js.org/)  [Dheeraj Chinni Ranga] (https://github.com/crdsrm)
 - [X] [Leaflet](http://leafletjs.com/) [Alexia Newgord](https://github.com/alne4294)
 - [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
+- [ ] [Survey of Visualization Techniques](http://textvis.lnu.se)
 
 ## Virtualization Technologies
 

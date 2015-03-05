@@ -31,7 +31,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/friendships/show|Priyanka Goyal|
 |/geo/reverse_geocod|Vikas Mehta|
 |/geo/search|Upendra Sabnis|
-|/help/privacy|Piyush Sudip Patel|
+|/help/configuration|Piyush Sudip Patel|
 |/help/languages|Heather Witte|
 |/lists/members/show|Nate Lapinski|
 |/lists/memberships|Justin McBride|

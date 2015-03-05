@@ -46,7 +46,7 @@ Use this page to claim your Twitter Endpoint for Homework 3.
 |/users/profile_banner|Kevin Rau|
 |/users/show|Alex Campbell|
 |/users/suggestions|David Baird|
-|/favorites/list|Brent Pivnik|
+|/lists/show|Brent Pivnik|
 |/mutes/users/ids/|Joe Cosenza|
 |/lists/subscriptions|Sanghee Kim|
 

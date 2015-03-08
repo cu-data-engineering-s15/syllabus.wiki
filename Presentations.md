@@ -2,7 +2,7 @@ This page will be used to track the presentations that students have made in the
 
 |Name|Topic|Date|Link|
 |:-:|:-:|:-:|:-:|
-|Vikas|MongoDB|02/26/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf)|
+|Vikas|MongoDB|02/26/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf?raw=true)|
 |Alex|Github|01/XX/2015|Slides|
-|David|git|01/XX/2015|Slides|
+|David|git|01/XX/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/git.pdf?raw=true)|
 |Dustin|Markdown|01/XX/2015|[Slides](https://github.com/taylordusting/s15_Taylor_markdown)|

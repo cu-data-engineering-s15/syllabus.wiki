@@ -1,5 +1,11 @@
 I will be keeping track of Homework assignments (big and small) for the seminar on this page. Homework assignments will typically be small programming assignments or tasks that need to be completed by all members of the class. I will make it clear for each assignment how it should be submitted.
 
+## Homework 4: Schedule your Presentations
+
+Homework 4 asks you to get serious about making a 20-30 minute presentation at an upcoming lecture on a topic related to data engineering. Take a look at the [suggested topics](https://github.com/cu-data-engineering-s15/syllabus/wiki/Topics) (or add your own as long as Prof. Anderson approves your choice). Then [sign up](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW4:-Picking-Your-Date!) to give the presentation.
+
+Every student should aim to make two presentations in this class. Please sign up for your presentations by Friday, March 13, 2015. Note: I need six students to sign up for talks for the week of March 16th (not this week but next week)!
+
 ## Homework 3: Make a Contribution to the Twitter Data Collection Framework
 
 Homework 3 will provide you with experience in adding functionality to an existing software framework&mdash;in this case the [Twitter Data Collection Framework](https://github.com/cu-data-engineering-s15/twitter_framework) presented in [Lecture 11](http://cu-data-engineering-s15.github.io/lecture_11/)&mdash;and with making pull requests in Github.

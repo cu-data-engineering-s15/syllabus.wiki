@@ -9,14 +9,16 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
 |11|NoSQL|Tuesday|03/31/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |11|NoSQL|Thursday|04/02/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|12|NoSQL|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|12|NoSQL|Thursday|04/09/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|13|NoSQL|Tuesday|04/14/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|13|NoSQL|Thursday|04/16/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|14|NoSQL|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|14|NoSQL|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|15|NoSQL|Tuesday|04/28/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|15|NoSQL|Thursday|04/30/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|12|Computation|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|12|Computation|Thursday|04/09/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|WebApps|Tuesday|04/14/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|VMs|Thursday|04/16/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|14|InfoViz|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|14|InfoViz|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|15|Misc|Tuesday|04/28/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|15|Misc|Thursday|04/30/15|TBD|TBD|TBD|TBD|TBD|TBD|
+
+Note: By "computation", I mean distributed computation frameworks like Hadoop and Spark. By "VMs", I mean things like virtualization technology and cloud services. By "WebApps", I mean client and server side frameworks for building web applications. By "InfoViz", I mean presentation frameworks like D3, Leaflet, and Turf. And for "Misc", I mean any of the remaining topics, including topics associated with previous themes.
 
 ## Not Enough Room?
 

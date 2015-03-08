@@ -1,0 +1,23 @@
+We will use this page to have students sign up to give talks on "big data"-related topics for the rest of the semester. Your goal as a student is to sign up to give at least two talks. Each talk should be on the order of 20 to 30 minutes long and should cover one of the topics we have listed on the [Topics](https://github.com/cu-data-engineering-s15/syllabus/wiki/Topics) page of the Wiki.
+
+Please edit the table below to sign up for a talk. Try to match your selected topic with the theme for the week (although, a perfect match is not required, as long as the talk is on topic for the course).
+
+|Week|Theme|Day|Date|Speaker 1|Topic 1|Speaker 2|Topic 2|Speaker 3|Topic 3|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10|NoSQL|Tuesday|03/17/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|10|NoSQL|Thursday|03/19/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
+|11|NoSQL|Tuesday|03/31/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|11|NoSQL|Thursday|04/02/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|12|NoSQL|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|12|NoSQL|Thursday|04/09/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|NoSQL|Tuesday|04/14/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|NoSQL|Thursday|04/16/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|14|NoSQL|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|14|NoSQL|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|15|NoSQL|Tuesday|04/28/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|15|NoSQL|Thursday|04/30/15|TBD|TBD|TBD|TBD|TBD|TBD|
+
+## Not Enough Room?
+
+If you cannot find a slot for a talk you would like to give, then put your name and topic down below. I will then figure out how to schedule all of the talks (perhaps by reducing the length of each talk so that more than three students can speak at a given lecture).

@@ -54,7 +54,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ### Processing Frameworks
 
-- [ ] [Spark](http://spark.apache.org)
+- [X] [Spark](http://spark.apache.org) [Josh Fermin](https://github.com/joshfermin)
 - [X] Hadoop && Map-Reduce: [Alex Campbell](https://github.com/Zandrr)
 - [X] Distributed Stream Processing System Architecture / Senior Project Overview: [Forrest Ridler](https://github.com/ridler)
 

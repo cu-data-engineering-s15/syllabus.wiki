@@ -7,8 +7,8 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |10|NoSQL|Tuesday|03/17/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |10|NoSQL|Thursday|03/19/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
-|11|NoSQL|Tuesday|03/31/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|11|NoSQL|Thursday|04/02/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|TBD|TBD|TBD|TBD|
+|11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|TBD|TBD|TBD|TBD|
 |12|Computation|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |12|Computation|Thursday|04/09/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |13|WebApps|Tuesday|04/14/15|TBD|TBD|TBD|TBD|TBD|TBD|

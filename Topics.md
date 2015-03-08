@@ -73,7 +73,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ## Cloud Computing
 
 - [X] [Amazon Web Services](https://aws.amazon.com) - [Priya Sudendra](http://github.com/psudendra)
-- [ ] [Google Cloud Platform](https://cloud.google.com)
+- [X] [Google Cloud Platform](https://cloud.google.com) [Joe Cosenza](http://github.com/joco1508)
 
 ## Supporting Technologies
 

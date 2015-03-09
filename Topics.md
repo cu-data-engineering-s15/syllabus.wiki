@@ -33,6 +33,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ### Columnar Data Stores
 
 - [ ] Cassandra - [Sheefali Tewari](https://github.com/sheefalit)
+- [ ] Cassandra Indexing and map reduce - [Vikas Mehta](https://github.com/cscibigdata)
 - [ ] Hbase - [Upendra Sabnis](https://github.com/upensabnis)
 
 ### Document Stores

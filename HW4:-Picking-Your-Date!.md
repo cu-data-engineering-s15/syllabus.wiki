@@ -7,12 +7,12 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |10|NoSQL|Tuesday|03/17/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |10|NoSQL|Thursday|03/19/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
-|11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|TBD|TBD|TBD|TBD|
+|11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|TBD|TBD|
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing and Map Reduce|
 |12|Computation|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|TBD|TBD|TBD|TBD|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|TBD|TBD|TBD|TBD|
-|13|VMs|Thursday|04/16/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|VMs|Thursday|04/16/15|Dan Bye|Google|TBD|TBD|TBD|TBD|
 |14|InfoViz|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |14|InfoViz|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |15|Misc|Tuesday|04/28/15|TBD|TBD|TBD|TBD|TBD|TBD|

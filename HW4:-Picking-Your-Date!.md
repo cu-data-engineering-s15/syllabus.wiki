@@ -11,7 +11,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|TBD|TBD|TBD|TBD|
 |12|Computation|Tuesday|04/07/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |12|Computation|Thursday|04/09/15|TBD|TBD|TBD|TBD|TBD|TBD|
-|13|WebApps|Tuesday|04/14/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|13|WebApps|Tuesday|04/14/15|David Aragon|React|TBD|TBD|TBD|TBD|
 |13|VMs|Thursday|04/16/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |14|InfoViz|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |14|InfoViz|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|

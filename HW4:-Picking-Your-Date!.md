@@ -13,7 +13,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|TBD|TBD|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|TBD|TBD|TBD|TBD|
 |13|VMs|Thursday|04/16/15|Dan Bye|Google|TBD|TBD|TBD|TBD|
-|14|InfoViz|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
+|14|InfoViz|Tuesday|04/21/15|Nathan Lapinski|Javascript Design Patterns|TBD|TBD|TBD|TBD|
 |14|InfoViz|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |15|Misc|Tuesday|04/28/15|TBD|TBD|Priya Sudendra|Amazon Web Services|TBD|TBD|
 |15|Misc|Thursday|04/30/15|TBD|TBD|TBD|TBD|TBD|TBD|

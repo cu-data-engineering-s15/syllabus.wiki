@@ -10,7 +10,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [ ] AngularJS
 - [ ] React [David Aragon](https://github.com/davidql)
-- [ ] Flux
+- [ ] Flux [Edward Zhu](https://github.com/zhued)
 
 #### Server Side
 

@@ -14,7 +14,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 #### Server Side
 
-- [ ] Sinatra - [William DeRaad](https://github.com/wderaad)
+- [X] Sinatra - [William DeRaad](https://github.com/wderaad)
 - [ ] Ruby on Rails - [Piyush Patel](https://github.com/pipa0979)
 - [ ] Django - [Tyler Bussell](https://github.com/TylerBussell)
 - [ ] Node / Express / [LoopBack](http://loopback.io/)

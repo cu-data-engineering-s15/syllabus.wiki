@@ -11,7 +11,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing and Map Reduce|
 |12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Closures and Applications|TBD|TBD|TBD|TBD|
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|TBD|TBD|
-|13|WebApps|Tuesday|04/14/15|David Aragon|React|TBD|TBD|TBD|TBD|
+|13|WebApps|Tuesday|04/14/15|David Aragon|React|William DeRaad|Sinatra|TBD|TBD|
 |13|VMs|Thursday|04/16/15|Dan Bye|Google|Alex Tsankov|Capistrano|TBD|TBD|
 |14|InfoViz|Tuesday|04/21/15|Brett Shouse|Turf|TBD|TBD|TBD|TBD|
 |14|InfoViz|Thursday|04/23/15|Dheeraj Chinni Ranga|D3|TBD|TBD|TBD|TBD|

@@ -18,6 +18,7 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] Ruby on Rails - [Piyush Patel](https://github.com/pipa0979)
 - [ ] Django - [Tyler Bussell](https://github.com/TylerBussell)
 - [ ] Node / Express / [LoopBack](http://loopback.io/)
+- [x] Flask - [Alexia Newgord](https://github.com/alne4294)
 - [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
   * https://jax-rs-spec.java.net/
   * https://jersey.java.net/

@@ -27,7 +27,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 ### Key-Value Stores
 
-- [ ] [Redis](http://redis.io)
+- [X] [Redis](http://redis.io) --- [Justin McBride] (https://github.com/dare599z)
 - [X] [Riak](http://basho.com/riak/) -  [Priyanka Goyal] (https://github.com/priyanka57)
 - [ ] [Memchached](http://www.memcached.org)
 

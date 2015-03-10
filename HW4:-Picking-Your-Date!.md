@@ -4,7 +4,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 
 |Week|Theme|Day|Date|Speaker 1|Topic 1|Speaker 2|Topic 2|Speaker 3|Topic 3|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|10|NoSQL|Tuesday|03/17/15|Forrest Ridler|Kafka / Stream Processing|TBD|TBD|TBD|TBD|
+|10|NoSQL|Tuesday|03/17/15|Forrest Ridler|Kafka / Stream Processing|Alex Tsankov|Apache Solr|TBD|TBD|
 |10|NoSQL|Thursday|03/19/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
 |11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|TBD|TBD|
@@ -12,7 +12,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Closures and Applications|TBD|TBD|TBD|TBD|
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|TBD|TBD|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|TBD|TBD|TBD|TBD|
-|13|VMs|Thursday|04/16/15|Dan Bye|Google|TBD|TBD|TBD|TBD|
+|13|VMs|Thursday|04/16/15|Dan Bye|Google|Alex Tsankov|Capistrano|TBD|TBD|
 |14|InfoViz|Tuesday|04/21/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |14|InfoViz|Thursday|04/23/15|TBD|TBD|TBD|TBD|TBD|TBD|
 |15|Misc|Tuesday|04/28/15|Nathan Lapinski|Javascript Design Patterns|Priya Sudendra|Amazon Web Services|TBD|TBD|

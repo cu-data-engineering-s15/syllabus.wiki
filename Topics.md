@@ -14,7 +14,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 #### Server Side
 
-- [X] Sinatra - [William DeRaad](https://github.com/wderaad)
+- [X] [Sinatra](http://www.sinatrarb.com/intro.html) - [William DeRaad](https://github.com/wderaad)
 - [ ] Ruby on Rails - [Piyush Patel](https://github.com/pipa0979)
 - [ ] Django - [Tyler Bussell](https://github.com/TylerBussell)
 - [ ] Node / Express / [LoopBack](http://loopback.io/)
@@ -65,6 +65,7 @@ The categories below are just an initial set. They will definitely expand and ev
 - [X] [D3](http://d3js.org/)  [Dheeraj Chinni Ranga] (https://github.com/crdsrm)
 - [X] [Leaflet](http://leafletjs.com/) [Alexia Newgord](https://github.com/alne4294)
 - [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
+- [X] [Vega](http://trifacta.github.io/vega/) - [William DeRaad](https://github.com/wderaad)
 - [ ] [Survey of Visualization Techniques](http://textvis.lnu.se)
 
 ## Virtualization Technologies

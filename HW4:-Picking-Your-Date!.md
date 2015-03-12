@@ -10,7 +10,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|Upendra Sabnis|HBase|
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing and Map Reduce|
 |12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Closures and Applications|TBD|TBD|TBD|TBD|
-|12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|TBD|TBD|
+|12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|Upendra Sabnis|Apache Storm|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|William DeRaad|Sinatra|Edward Zhu|Flux|
 |13|VMs|Thursday|04/16/15|Dan Bye|Google|Alex Tsankov|Capistrano|Jonathan Song|Docker|
 |14|InfoViz|Tuesday|04/21/15|Brett Shouse|Turf|Heather Witte|JavaScript InfoVis Toolkit|Alexia Newgord|Flask|

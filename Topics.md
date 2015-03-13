@@ -46,7 +46,7 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] [CouchDB 2.X](https://couchdb.apache.org/developer-preview/2.0/)
 - [ ] [Solr](https://lucene.apache.org/solr/)
 - [x] [ElasticSearch](http://www.elasticsearch.org): [Sanghee Kim](https://github.com/sangheestyle)
-- [ ] [Couchbase](http://www.couchbase.com)
+- [X] [Couchbase](http://www.couchbase.com): [Ian Moore](https://github.com/brefew)
 
 ### Graph Databases
 

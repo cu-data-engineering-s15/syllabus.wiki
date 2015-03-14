@@ -9,14 +9,14 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
 |11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|Upendra Sabnis|HBase|
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing and Map Reduce|
-|12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Closures and Applications|Phil Leonowens|Flask|TBD|TBD|
+|12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Closures and Applications|Phil Leonowens|Flask|Piyush Sudip Patel|Ruby on Rails|
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|Upendra Sabnis|Apache Storm|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|William DeRaad|Sinatra|Edward Zhu|Flux|
 |13|VMs|Thursday|04/16/15|Dan Bye|Google|Alex Tsankov|Capistrano|Jonathan Song|Docker|
 |14|InfoViz|Tuesday|04/21/15|Brett Shouse|Turf|Heather Witte|JavaScript InfoVis Toolkit|Alexia Newgord|Flask|
 |14|InfoViz|Thursday|04/23/15|Dheeraj Chinni Ranga|D3|Alexia Newgord|Leaflet|William DeRaad|Vega|
 |15|Misc|Tuesday|04/28/15|Nathan Lapinski|Javascript Design Patterns|Priya Sudendra|Amazon Web Services|David Baird|Puppet|
-|15|Misc|Thursday|04/30/15|Dheeraj Chinni Ranga|Cloud Init|TBD|TBD|TBD|TBD|
+|15|Misc|Thursday|04/30/15|Dheeraj Chinni Ranga|Cloud Init|Piyush Sudip Patel|TBD|TBD|TBD|
 
 Note: By "computation", I mean distributed computation frameworks like Hadoop and Spark. By "VMs", I mean things like virtualization technology and cloud services. By "WebApps", I mean client and server side frameworks for building web applications. By "InfoViz", I mean presentation frameworks like D3, Leaflet, and Turf. And for "Misc", I mean any of the remaining topics, including topics associated with previous themes.
 

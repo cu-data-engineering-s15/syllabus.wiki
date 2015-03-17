@@ -23,3 +23,5 @@ Note: By "computation", I mean distributed computation frameworks like Hadoop an
 ## Not Enough Room?
 
 If you cannot find a slot for a talk you would like to give, then put your name and topic down below. I will then figure out how to schedule all of the talks (perhaps by reducing the length of each talk so that more than three students can speak at a given lecture).
+
+Survey of Visualization Techniques - Kevin Rau

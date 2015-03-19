@@ -4,7 +4,7 @@ This page will be used to track the presentations that students have made in the
 |:-:|:-:|:-:|:-:|
 |Dan|DocumentDB|03/19/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
 |Catherine|memcached|03/19/2015|Slides
-|Forrest|Apache Kafka|03/17/2015|Slides
+|Forrest|Apache Kafka|03/17/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/kafka.pdf)
 |Alex|Solr|03/17/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/solr.pdf)
 |Justin|Redis|03/17/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/redis.pdf)
 |Vikas|MongoDB|02/26/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf?raw=true)|

@@ -2,6 +2,11 @@ This page will be used to track the presentations that students have made in the
 
 |Name|Topic|Date|Link|
 |:-:|:-:|:-:|:-:|
+|Dan|DocumentDB|03/19/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
+|Catherine|memcached|03/19/2015|Slides
+|Forrest|Apache Kafka|03/17/2015|Slides
+|Alex|Solr|03/17/2015|Slides
+|Justin|Redis|03/17/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/redis.pdf)
 |Vikas|MongoDB|02/26/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf?raw=true)|
 |Alex|Github|01/22/2015|[Slides](https://speakerdeck.com/zandrr/intro-to-github)|
 |David|git|01/22/2015|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/git.pdf?raw=true)/[Repo](https://github.com/driabwb/S15_Baird_Data_Lecture_Notes/blob/master/Presentations/Presentation.md)|

@@ -22,7 +22,8 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
   * https://jax-rs-spec.java.net/
   * https://jersey.java.net/
-- [ ] Imgur API [Dustin Taylor](https://github.com/taylordusting)
+- [ ] Imgur API [Dustin Taylor](https://github.com/taylordusting)  
+
 ## NoSQL
 
 ### Key-Value Stores

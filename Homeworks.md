@@ -1,5 +1,40 @@
 I will be keeping track of Homework assignments (big and small) for the seminar on this page. Homework assignments will typically be small programming assignments or tasks that need to be completed by all members of the class. I will make it clear for each assignment how it should be submitted.
 
+## Homework 5: Semester Project
+
+Over the last five weeks of the semester, your last assignment for our seminar is to work on a complete prototype that makes use of some of the software frameworks that we have reviewed or discussed in class this semester. You should work on this assignment in teams of 2 to 4 students.
+
+Your main tasks are the following:
+
+1. Identify a data set of interest. You can choose to collect a large Twitter data set (with our Twitter framework if you want) and base your project off that. Or, as mentioned in class, you can take a look at a number of <q>open data</q> websites on the web (such as [DATA.GOV](http://www.data.gov/)) to base your project on.
+
+2. Identify a set of questions you would like to answer using this data set or identify the types of activities you would like to support over this data set. How would you like your users to browse the data set? What sort of metrics would you generate using this data set? What sort of visualizations can be built on top of this data set?
+
+3. Identify a NoSQL data store that you will use to store the data set. Import your data set into that data store. Keep track of any scripts you write to <q>clean up</q> the data set or to import the data set into your selected data store.
+
+4. Write a web service that allows you to perform CRUD (create, read, update, delete) and query operations on the elements in the data set. You can use any of the technologies that we've seen in class this semester for doing that (nodejs, express, Sinatra, Ruby on Rails, Flask, etc.).
+
+5. Write a client-side web application that makes use of the web service to display the data set and to answer the questions and/or implement the activities you identified in step 2 above.
+
+6. Create a public repository in Github for your project. Document your application in your README.md; place supplemental information about your project in the repository's wiki. Make use of issues and pull requests to document the development history of your project.
+
+The requirements of number 6 in the list above means that one member of your team should create an official version of the repository, perhaps with just a README file to start, and then each member of your team should fork that repository and work in the forked repositories for day-to-day development.
+
+Develop a process for creating pull requests on the official repository and merging in changes after they have been reviewed. Make sure that your team members are good about synching the latest changes from the _upstream_ repository into their forked repositories as you make progress on the project.
+
+The goal by the end of the semester is to have each team demonstrate mastery of the data life cycle for a system that works with a large data set and the software engineering tools and techniques that are needed to manage such a project.
+
+You should send Prof. Anderson an e-mail message with the following details as soon as possible:
+
+ * your team members
+ * the data set you will be using
+ * the questions/activities you plan to implement on top of that data set
+ * the technology stack you will use to implement your project (NoSQL database plus the frameworks you will use to create your web service and web application)
+ * the URL of your official GitHub repo for this project
+
+This project is due by the last day of the semester: Friday, May 1, 2015. Stay tuned for additional details; Prof. Anderson plans to establish deadlines to make sure that each team is making adequate progress each week.
+
+
 ## Homework 4: Schedule your Presentations
 
 Homework 4 asks you to get serious about making a 20-30 minute presentation at an upcoming lecture on a topic related to data engineering. Take a look at the [suggested topics](https://github.com/cu-data-engineering-s15/syllabus/wiki/Topics) (or add your own as long as Prof. Anderson approves your choice). Then [sign up](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW4:-Picking-Your-Date!) to give the presentation.

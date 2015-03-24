@@ -6,6 +6,6 @@ If you need a team member, then describe your project. If you're looking to join
 
 My name is ...
 
-# Team Looking for Members
+# Teams Looking for Members
 
 Our team is ...

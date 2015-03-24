@@ -1,4 +1,4 @@
-Use this page to help create teams of 2 to 4 students. You can do this in a number of ways. One way would be to create an entry below that advertises the service you want to create. Like this:
+Use this page to help create teams of 2 to 4 students for Homework 1. You can do this in a number of ways. One way would be to create an entry below that advertises the service you want to create. Like this:
 
 ---
 

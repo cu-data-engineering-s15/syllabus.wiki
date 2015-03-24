@@ -5,7 +5,7 @@
  - [HW3: Claim Your Endpoint](https://github.com/cu-data-engineering-s15/syllabus/wiki/Claim-Your-Endpoint!)
  - [HW4: Pick Your Date](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW4:-Picking-Your-Date!)
 - [Teams](https://github.com/cu-data-engineering-s15/syllabus/wiki/Teams)
- - [HW 1 Team Formation](https://github.com/cu-data-engineering-s15/syllabus/wiki/Team-Formation)
+ - [HW 1 Team Formation](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW-1-Team-Formation)
 - [Presentations](https://github.com/cu-data-engineering-s15/syllabus/wiki/Presentations)
  - [List of Possible Topics](https://github.com/cu-data-engineering-s15/syllabus/wiki/Topics)
 - Useful Links

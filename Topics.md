@@ -52,7 +52,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ### Graph Databases
 
 - [X] Neo4J: [Priyanka Goyal] (https://github.com/priyanka57)
-- [ ] Advanced Cypher (Neo4J's Query Language)
+- [X] Advanced Cypher (Neo4J's Query Language) [Ian Moore] (https://github.com/Brefew)
 - [X] [Titan:](https://thinkaurelius.github.io/titan/) [Dan Bye](https://github.com/CaptainAtlas)
 
 ### Processing Frameworks

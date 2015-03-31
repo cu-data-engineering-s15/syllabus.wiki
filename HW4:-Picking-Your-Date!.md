@@ -26,6 +26,8 @@ If you cannot find a slot for a talk you would like to give, then put your name 
 
 Survey of Visualization Techniques - Kevin Rau
 
+CouchBase - Ian Moore
+
 Google Cloud Platform - Joe Cosenza
 
 Fig - Brent Pivnik

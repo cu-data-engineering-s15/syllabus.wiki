@@ -8,7 +8,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |10|NoSQL|Thursday|03/19/15|Dan Matthews|DocumentDB on Azure|Tyler Bussell|Couch DB|Catherine Dewerd|Memchached|
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
 |11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|Upendra Sabnis|HBase|
-|11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing and Map Reduce|
+|11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing|
 |12|Computation|Tuesday|04/07/15|Nathan Lapinski|Javascript Async and Promises|Phil Leonowens|Flask|Piyush Sudip Patel|Ruby on Rails|
 |12|Computation|Thursday|04/09/15|Alex Campbell|Hadoop|Josh Fermin|Spark|Upendra Sabnis|Apache Storm|
 |13|WebApps|Tuesday|04/14/15|David Aragon|React|William DeRaad|Sinatra|Edward Zhu|Flux|

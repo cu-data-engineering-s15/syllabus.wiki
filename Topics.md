@@ -8,7 +8,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 #### Client Side
 
-- [ ] AngularJS
+- [ ] AngularJS - [Kevin Rau](https://github.com/Kevin-Rau)
 - [ ] React [David Aragon](https://github.com/davidql)
 - [ ] Flux [Edward Zhu](https://github.com/zhued)
 

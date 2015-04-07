@@ -19,9 +19,9 @@ The categories below are just an initial set. They will definitely expand and ev
 - [ ] Django - [Tyler Bussell](https://github.com/TylerBussell)
 - [ ] Node / Express / [LoopBack](http://loopback.io/)
 - [x] Flask - [Alexia Newgord](https://github.com/alne4294)
-- [ ] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
+- [X] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
   * https://jax-rs-spec.java.net/
-  * https://jersey.java.net/
+  * https://jersey.java.net/ [Brett Shouse](https://github.com/bshouse)
 - [ ] Imgur API [Dustin Taylor](https://github.com/taylordusting)  
 
 ## NoSQL

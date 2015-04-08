@@ -21,7 +21,7 @@ The categories below are just an initial set. They will definitely expand and ev
 - [x] Flask - [Alexia Newgord](https://github.com/alne4294)
 - [X] JAX-RS: Java's API for RESTful webservices (using Jersey reference implementation), resources:
   * https://jax-rs-spec.java.net/
-  * https://jersey.java.net/ [Brett Shouse](https://github.com/bshouse)
+  * https://jersey.java.net/ [Brett Shouse](https://github.com/bshouse) - [Slides](http://bunkrapp.com/present/3xtnk9/#1)
 - [ ] Imgur API [Dustin Taylor](https://github.com/taylordusting)  
 
 ## NoSQL
@@ -65,7 +65,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [X] [D3](http://d3js.org/)  [Dheeraj Chinni Ranga] (https://github.com/crdsrm)
 - [X] [Leaflet](http://leafletjs.com/) [Alexia Newgord](https://github.com/alne4294)
-- [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
+- [X] [Turf](http://turfjs.org) [Brett Shouse] (https://github.com/bshouse) - [Slides] (http://bunkrapp.com/idahoincolorado/turfjs/)
 - [X] [Vega](http://trifacta.github.io/vega/) - [William DeRaad](https://github.com/wderaad)
 - [X] [Survey of Visualization Techniques](http://textvis.lnu.se) - [Kevin Rau](https://github.com/Kevin-Rau)
 

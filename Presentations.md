@@ -24,3 +24,4 @@ This page will be used to track the presentations that students have made in the
 |Name|Topic|Link|
 |:-:|:-:|:-:|
 |Neil|Exelixi|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/exelixi.pdf)
+|Neil|Hama|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)

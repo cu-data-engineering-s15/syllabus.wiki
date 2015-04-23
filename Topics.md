@@ -72,6 +72,7 @@ The categories below are just an initial set. They will definitely expand and ev
 ## Virtualization Technologies
 
 - [ ] [Docker](https://www.docker.com) - [Jonathan Song](https://github.com/RedRuby67)
+- [ ] [Docker Hub](https://www.docker.com) - [Jonathan Song](https://github.com/RedRuby67)
 - [ ] [Fig](http://www.fig.sh/index.html)
 
 ## Cloud Computing

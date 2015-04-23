@@ -5,7 +5,7 @@ Please edit the table below to sign up for a talk. Try to match your selected to
 |Week|Theme|Day|Date|Speaker 1|Topic 1|Speaker 2|Topic 2|Speaker 3|Topic 3|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |10|NoSQL|Tuesday|03/17/15|Forrest Ridler|Kafka / Stream Processing|Alex Tsankov|Apache Solr|Justin McBride|Redis|
-|10|NoSQL|Thursday|03/19/15|Dan Matthews|DocumentDB on Azure|Tyler Bussell|Couch DB|Catherine Dewerd|Memchached|
+|10|NoSQL|Thursday|03/19/15|Dan Matthews|DocumentDB on Azure|Tyler Bussell|Couch DB|Catherine Dewerd|Memcached|
 |:sunny:|:palm_tree:|:ocean:|:tropical_fish:|Spring|Break|:zzz:|:sunglasses:|:koala:|:surfer:|
 |11|NoSQL|Tuesday|03/31/15|Priyanka Goyal|Neo4J|Dan Bye|Titan|Upendra Sabnis|HBase|
 |11|NoSQL|Thursday|04/02/15|Priyanka Goyal|Riak|Sheefali Tewari|Cassandra|Vikas Mehta|Cassandra Indexing|

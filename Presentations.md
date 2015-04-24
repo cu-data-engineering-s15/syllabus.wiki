@@ -30,3 +30,4 @@ This page will be used to track the presentations that students have made in the
 |Neil|Exelixi|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/exelixi.pdf)
 |Neil|Hama|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)
 |Brett|Jersey|[Slides](http://bunkrapp.com/present/3xtnk9/#1)
+|David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)

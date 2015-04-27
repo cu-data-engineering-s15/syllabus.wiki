@@ -35,3 +35,5 @@ Fig - Brent Pivnik
 Pig / Pig Latin - Max Harris
 
 Node - Edward Zhu
+
+Mongo Sharding + GridFS - Josh Fermin

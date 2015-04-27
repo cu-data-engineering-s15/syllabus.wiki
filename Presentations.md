@@ -5,6 +5,7 @@ This page will be used to track the presentations that students have made in the
 |Date|Name|Topic|Link|
 |:-:|:-:|:-:|:-:|
 |04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)
+|04/16/2015|Jonathan Song|Docker|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
 |04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)
 |04/14/2015|Edward|Flux|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)|
 |04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)

@@ -5,6 +5,7 @@ This page will be used to track the presentations that students have made in the
 |Date|Name|Topic|Link|
 |:-:|:-:|:-:|:-:|
 |04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)
+|04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)
 |04/14/2015|Edward|Flux|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)|
 |04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)
 |04/14/2015|David|React|[Slides](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)|
@@ -16,7 +17,7 @@ This page will be used to track the presentations that students have made in the
 |03/19/2015|Dan|DocumentDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
 |03/19/2015|Catherine|memcached|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)
 |03/17/2015|Forrest|Apache Kafka|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/kafka.pdf)
-|03/17/2015|Alex|Solr|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/solr.pdf)
+|03/17/2015|Alex Tsabnkov|Solr|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/solr.pdf)
 |03/17/2015|Justin|Redis|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/redis.pdf)
 |02/26/2015|Vikas|MongoDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf?raw=true)|
 |01/22/2015|Alex|Github|[Slides](https://speakerdeck.com/zandrr/intro-to-github)|

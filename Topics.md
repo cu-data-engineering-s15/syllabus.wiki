@@ -42,6 +42,7 @@ The categories below are just an initial set. They will definitely expand and ev
 
 - [ ] MongoDB: 
   * [ ] Overview (Consistency, Availability, Transactions, Scaling) & Basic Queries: Vikas Mehta
+  * [X] Mongo Sharding + GridFS: [Josh Fermin](https://github.com/joshfermin)
 - [X] Solr: [Alexander Tsankov](https://github.com/antsankov)
 - [ ] [CouchDB 1.X](http://couchdb.apache.org)
 - [ ] [CouchDB 2.X](https://couchdb.apache.org/developer-preview/2.0/)

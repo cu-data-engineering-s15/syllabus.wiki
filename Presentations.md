@@ -8,6 +8,7 @@ This page will be used to track the presentations that students have made in the
 |04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)
 |04/16/2015|Jonathan Song|Docker|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
 |04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)
+|04/16/2015|Dan Bye|Google|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)
 |04/14/2015|Edward|Flux|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)|
 |04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)
 |04/14/2015|David|React|[Slides](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)|
@@ -36,3 +37,4 @@ This page will be used to track the presentations that students have made in the
 |Neil|Hama|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)
 |Brett|Jersey|[Slides](http://bunkrapp.com/present/3xtnk9/#1)
 |David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)
+|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)

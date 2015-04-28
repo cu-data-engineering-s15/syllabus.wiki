@@ -4,6 +4,7 @@ This page will be used to track the presentations that students have made in the
 
 |Date|Name|Topic|Link|
 |:-:|:-:|:-:|:-:|
+|04/28/2015|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)
 |04/23/2015|William DeRaad|Vega|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Vega - Will DeRaad.pdf)
 |04/21/2015|Alexia|Flask|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
 |04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)
@@ -38,4 +39,3 @@ This page will be used to track the presentations that students have made in the
 |Neil|Hama|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)
 |Brett|Jersey|[Slides](http://bunkrapp.com/present/3xtnk9/#1)
 |David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)
-|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)

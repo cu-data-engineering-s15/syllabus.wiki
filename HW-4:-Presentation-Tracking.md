@@ -3,71 +3,100 @@ I'm using this page to track that each student contributed at least two presenta
 If you do not have two presentations listed below, then I will need your second presentation sent to me by Wednesday, May 6th, at the latest.
 
 - David A.
-
+ - React
+ - Backbone
 - David B.
-
+ - git
+ - Puppet
 - Louis B.
-
+ - Google's BigTable
 - Tyler B.
-
+ - Couch DB
 - Dan B.
-
+ - Titan
+ - Google Cloud Services
 - Dheeraj C.
-
+ - D3, Part 1
+ - D3, Part 2
 - Alex C.
-
+ - Github
+ - Hadoop
 - Joe C.
-
+ - ???
+ - ???
 - Catherine D.
-
+ - Memcached
+ - ???
 - William D.
-
+ - Sinatra
+ - Vega
 - Joshua F.
-
+ - Spark
 - Priyanka G.
-
+ - Neo4J
+ - Riak
 - Max H.
-
+ - ???
+ - ???
 - Sanghee K.
-
+ - ???
+ - ???
 - Phil L.
-
+ - Flask
+ - ???
 - Nate L.
-
+ - Javascript: Closures and Design Patterns
+ - Javascript, Async and Promises
 - Dan M.
-
+ - DocumentDB on Azure
 - Justin M.
-
+ - Redis
+ - ???
 - Ian M.
-
+ - ???
+ - ???
 - Alexia N.
-
+ - Flask
+ - Leaflet
 - Vikas M.
-
+ - MongoDB
+ - Cassandra Indexing
 - Neil N.
-
+ - Exelixi
+ - Hama
 - Brent P.
-
+ - ???
+ - ???
 - Piyush P.
-
+ - Ruby on Rails
+ - Ext-js
 - Kevin R.
-
+ - ???
+ - ???
 - Forrest R.
-
+ - Kafka / Stream Processing
+ - ???
 - Jonathan S.
-
+ - Docker
 - Priya S.
-
+ - Amazon Web Services
 - Upendra S.
-
+ - HBase
+ - Storm
 - Brett S.
-
+ - Turf
+ - Jersey
 - Dustin T.
-
+ - Markdown
 - Sheefali T.
-
+ - Cassandra
+ - ???
 - Alex T.
-
+ - Apache Solr
+ - Capistrano
 - Heather W.
-
+ - JavaScript InfoVis Toolkit
+ - ???
 - Edward Z.
+ - Flux
+ - ???

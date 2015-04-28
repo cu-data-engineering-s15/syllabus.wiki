@@ -10,8 +10,10 @@ If you do not have two presentations listed below, then I will need your second 
  - Puppet
 - Louis B.
  - Google's BigTable
+ - ???
 - Tyler B.
  - Couch DB
+ - ???
 - Dan B.
  - Titan
  - Google Cloud Services
@@ -50,6 +52,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Javascript, Async and Promises
 - Dan M.
  - DocumentDB on Azure
+ - ???
 - Justin M.
  - Redis
  - ???
@@ -79,8 +82,10 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
 - Jonathan S.
  - Docker
+ - ???
 - Priya S.
  - Amazon Web Services
+ - ???
 - Upendra S.
  - HBase
  - Storm

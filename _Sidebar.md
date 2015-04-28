@@ -4,6 +4,7 @@
  - [Homework 1 Submissions](https://github.com/cu-data-engineering-s15/syllabus/wiki/Homework-1-Submissions)
  - [HW3: Claim Your Endpoint](https://github.com/cu-data-engineering-s15/syllabus/wiki/Claim-Your-Endpoint!)
  - [HW4: Pick Your Date](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW4:-Picking-Your-Date!)
+ - [HW4: Tracking](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW-4:-Presentation-Tracking)
 - [Teams](https://github.com/cu-data-engineering-s15/syllabus/wiki/Teams)
  - [HW 1 Team Formation](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW-1-Team-Formation)
  - [HW 5 Team Formation](https://github.com/cu-data-engineering-s15/syllabus/wiki/HW-5-Team-Formation)

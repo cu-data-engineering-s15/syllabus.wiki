@@ -60,7 +60,7 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
  - ???
 - Alexia N.
- - Flask
+ - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
  - Leaflet
 - Vikas M.
  - MongoDB

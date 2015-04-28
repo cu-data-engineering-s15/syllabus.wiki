@@ -72,7 +72,7 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
  - ???
 - Piyush P.
- - Ruby on Rails
+ - [Ruby on Rails](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
  - Ext-js
 - Kevin R.
  - ???

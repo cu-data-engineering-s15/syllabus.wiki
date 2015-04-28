@@ -31,7 +31,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Sinatra
  - Vega
 - Joshua F.
- - Spark
+ - [Spark](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)
 - Priyanka G.
  - Neo4J
  - Riak

@@ -27,8 +27,8 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
  - ???
 - Catherine D.
- - Memcached
- - ???
+ - [Memcached](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)
+ - EmberJS
 - William D.
  - Sinatra
  - Vega

@@ -81,8 +81,8 @@ If you do not have two presentations listed below, then I will need your second 
  - Kafka / Stream Processing
  - ???
 - Jonathan S.
- - Docker
- - ???
+ - [Docker] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
+ - [Docker Hub] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker%20Hub.pdf)
 - Priya S.
  - Amazon Web Services
  - ???

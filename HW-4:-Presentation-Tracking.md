@@ -90,8 +90,8 @@ If you do not have two presentations listed below, then I will need your second 
  - HBase
  - Storm
 - Brett S.
- - Turf
- - Jersey
+ - [Turf](http://bunkrapp.com/idahoincolorado/turfjs/)
+ - [Jersey](http://bunkrapp.com/present/3xtnk9/#1)
 - Dustin T.
  - Markdown
 - Sheefali T.

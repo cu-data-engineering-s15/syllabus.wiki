@@ -4,29 +4,32 @@ This page will be used to track the presentations that students have made in the
 
 |Date|Name|Topic|Link|
 |:-:|:-:|:-:|:-:|
-|04/28/2015|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)
-|04/23/2015|William DeRaad|Vega|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Vega - Will DeRaad.pdf)
-|04/23/2015|Alexia|Leaflet|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)
-|04/21/2015|Alexia|Flask|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
-|04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)
-|04/16/2015|Jonathan Song|Docker|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
-|04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)
-|04/16/2015|Dan Bye|Google|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)
+|04/28/2015|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)|
+|04/23/2015|William DeRaad|Vega|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Vega - Will DeRaad.pdf)|
+|04/23/2015|Alexia|Leaflet|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)|
+|04/21/2015|Alexia|Flask|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)|
+|04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)|
+|04/16/2015|Jonathan Song|Docker|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)|
+|04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)|
+|04/16/2015|Dan Bye|Google|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)|
 |04/14/2015|Edward|Flux|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)|
-|04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)
+|04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)|
 |04/14/2015|David|React|[Slides](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)|
-|04/07/2015|Piyush|Ruby on Rails|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
-|04/07/2015|Josh|Spark|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)
-|04/07/2015|Nate|Javascript|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/JavascriptClosuresDesignPatterns.pdf)
-|04/02/2015|Sheefali|Cassandra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cassandra.pdf)
-|04/02/2015|Priyanka|Riak|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Riak_PriyankaGoyal.pdf)
-|03/31/2015|Upendra|Apache HBase|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHBase.pdf)
-|03/31/2015|Priyanka|Neo4J|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Neo4J_PriyankaGoyal.pdf)
-|03/19/2015|Dan|DocumentDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
-|03/19/2015|Catherine|memcached|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)
-|03/17/2015|Forrest|Apache Kafka|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/kafka.pdf)
-|03/17/2015|Alex Tsankov|Solr|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/solr.pdf)
-|03/17/2015|Justin|Redis|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/redis.pdf)
+|04/09/2015|Josh|Spark|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)|
+|04/07/2015|Phil|Flask|Slides|
+|04/07/2015|Piyush|Ruby on Rails|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)|
+|04/07/2015|Nate|Javascript|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/JavascriptClosuresDesignPatterns.pdf)|
+|04/02/2015|Vikas|Cassandra Indexing|Slides|
+|04/02/2015|Sheefali|Cassandra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cassandra.pdf)|
+|04/02/2015|Priyanka|Riak|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Riak_PriyankaGoyal.pdf)|
+|03/31/2015|Upendra|Apache HBase|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHBase.pdf)|
+|03/31/2015|Priyanka|Neo4J|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Neo4J_PriyankaGoyal.pdf)|
+|03/19/2015|Tyler|Couch DB|Slides|
+|03/19/2015|Dan|DocumentDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)|
+|03/19/2015|Catherine|memcached|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)|
+|03/17/2015|Forrest|Apache Kafka|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/kafka.pdf)|
+|03/17/2015|Alex Tsankov|Solr|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/solr.pdf)|
+|03/17/2015|Justin|Redis|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/redis.pdf)|
 |02/26/2015|Vikas|MongoDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf?raw=true)|
 |01/22/2015|Alex|Github|[Slides](https://speakerdeck.com/zandrr/intro-to-github)|
 |01/22/2015|David|git|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/git.pdf?raw=true)/[Repo](https://github.com/driabwb/S15_Baird_Data_Lecture_Notes/blob/master/Presentations/Presentation.md)|

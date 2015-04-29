@@ -97,7 +97,7 @@ s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
  - Markdown
 - Sheefali T.
  - Cassandra
- - ???
+ - Fuzzy String Matching
 - Alex T.
  - Apache Solr
  - Capistrano

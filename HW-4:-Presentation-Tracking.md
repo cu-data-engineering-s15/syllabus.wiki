@@ -24,7 +24,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Github
  - Hadoop
 - Joe C.
- - ???
+ - Google Cloud Engine
  - ???
 - Catherine D.
  - [Memcached](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)

@@ -105,5 +105,5 @@ s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
  - JavaScript InfoVis Toolkit
  - ???
 - Edward Z.
- - Flux
- - Node
+ - [Flux](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)
+ - [Node.js](http://edwardzhu.me/node_presentation/)

@@ -76,8 +76,8 @@ s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
  - [Ruby on Rails](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
  - Ext-js
 - Kevin R.
- - ???
- - ???
+ - AngularJS
+ - Survey of Visualization Techniques
 - Forrest R.
  - Kafka / Stream Processing
  - ???

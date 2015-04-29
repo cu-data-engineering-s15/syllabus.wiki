@@ -62,7 +62,7 @@ s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
  - ???
 - Alexia N.
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
- - Leaflet
+ - [Leaflet](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)
 - Vikas M.
  - MongoDB
  - Cassandra Indexing

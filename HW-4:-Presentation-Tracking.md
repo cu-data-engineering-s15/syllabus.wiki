@@ -70,8 +70,8 @@ s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
  - Exelixi
  - Hama
 - Brent P.
- - ???
- - ???
+ - Docker Compose
+ - RethinkDB
 - Piyush P.
  - [Ruby on Rails](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
  - Ext-js

@@ -25,7 +25,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Hadoop
 - Joe C.
  - [Google Cloud Engine](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GoogleCloudPlatformJoe.pdf)
- - ???
+ - fabric
 - Catherine D.
  - [Memcached](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)
  - [EmberJS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/EmberJS.pdf)

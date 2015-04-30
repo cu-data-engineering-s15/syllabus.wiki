@@ -4,6 +4,7 @@ This page will be used to track the presentations that students have made in the
 
 |Date|Name|Topic|Link|
 |:-:|:-:|:-:|:-:|
+|04/30/2015|Louis BOUDDHOU|BigTable|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/BigTable.pdf)|
 |04/28/2015|Dan Bye|Titan|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)|
 |04/23/2015|William DeRaad|Vega|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Vega - Will DeRaad.pdf)|
 |04/23/2015|Alexia|Leaflet|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)|

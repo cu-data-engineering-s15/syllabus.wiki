@@ -36,7 +36,9 @@ If you do not have two presentations listed below, then I will need your second 
  - [Spark](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)
  - [Mongo Sharding + GridFS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)
 - Priyanka G.
- - Neo4J
+ - [Neo4J](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Neo4J_PriyankaGoyal.pdf)
+ - [Riak](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Riak_PriyankaGoyal.pdf) 
+- Neo4J
  - Riak
 - Max H.
  - ???

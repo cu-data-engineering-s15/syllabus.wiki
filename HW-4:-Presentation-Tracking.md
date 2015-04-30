@@ -90,8 +90,8 @@ If you do not have two presentations listed below, then I will need your second 
  - HBase
  - Storm
 - Brett S.
- - [Turf](http://bunkrapp.com/idahoincolorado/turfjs/)
- - [Jersey](http://bunkrapp.com/present/3xtnk9/#1)
+ - Turf [PDF](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/turfjs.pdf) [HTML](http://bunkrapp.com/idahoincolorado/turfjs/)
+ - Jersey [PDF](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Jersey.pdf) [HTML](http://bunkrapp.com/present/3xtnk9/#1)
 - Dustin T.
  - Markdown
 - Sheefali T.

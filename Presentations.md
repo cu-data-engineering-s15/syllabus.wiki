@@ -8,7 +8,7 @@ This page will be used to track the presentations that students have made in the
 |04/23/2015|William DeRaad|Vega|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Vega - Will DeRaad.pdf)|
 |04/23/2015|Alexia|Leaflet|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)|
 |04/21/2015|Alexia|Flask|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)|
-|04/21/2015|Brett|Turf|[Slides](http://bunkrapp.com/idahoincolorado/turfjs/#1)|
+|04/21/2015|Brett|Turf|[HTML](http://bunkrapp.com/idahoincolorado/turfjs/#1)/[PDF](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/turfjs.pdf)|
 |04/16/2015|Jonathan Song|Docker|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)|
 |04/16/2015|Alex Tsankov|Capistrano|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/capistrano.pdf)|
 |04/16/2015|Dan Bye|Google|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)|
@@ -41,6 +41,6 @@ This page will be used to track the presentations that students have made in the
 |:-:|:-:|:-:|
 |Neil|Exelixi|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/exelixi.pdf)|
 |Neil|Hama|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)|
-|Brett|Jersey|[Slides](http://bunkrapp.com/present/3xtnk9/#1)|
+|Brett|Jersey|[HTML](http://bunkrapp.com/present/3xtnk9/#1)/[PDF](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Jersey.pdf)|
 |David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)|
 |Joe|Google Cloud Platform|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GoogleCloudPlatformJoe.pdf)|

@@ -20,9 +20,9 @@ If you do not have two presentations listed below, then I will need your second 
 - Dheeraj C.
  - D3, Part 1
  - D3, Part 2
-- Alex C.
- - Github
- - Hadoop
+- Alex Campbell
+ - [Github](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GitHub_presentation.pdf)
+ - [Hadoop](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hadoop_presentation.pdf)
 - Joe C.
  - [Google Cloud Engine](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GoogleCloudPlatformJoe.pdf)
  - fabric

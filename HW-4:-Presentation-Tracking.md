@@ -3,8 +3,8 @@ I'm using this page to track that each student contributed at least two presenta
 If you do not have two presentations listed below, then I will need your second presentation sent to me by Wednesday, May 6th, at the latest.
 
 - David A.
- - React
- - Backbone
+ - [React](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)
+ - [Backbone](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit#slide=id.p)
 - David B.
  - git
  - Puppet

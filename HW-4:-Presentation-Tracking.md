@@ -52,7 +52,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Javascript, Async and Promises
 - Dan M.
  - DocumentDB on Azure
- - ???
+ - Linux VM on Azure
 - Justin M.
  - Redis
  - ???

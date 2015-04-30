@@ -48,3 +48,4 @@ This page will be used to track the presentations that students have made in the
 |Edward Zhu|Node.js|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Node.pdf)|
 |Josh Fermin|Mongo Sharding + GridFS|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)|
 |Catherine|EmberJS|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/EmberJS.pdf)|
+|Jonathan Song|Docker Hub|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker%20Hub.pdf)|

@@ -15,8 +15,8 @@ If you do not have two presentations listed below, then I will need your second 
  - Couch DB
  - ???
 - Dan B.
- - Titan
- - Google Cloud Services
+ - [Titan](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)
+ - [Google Cloud Services](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)
 - Dheeraj C.
  - D3, Part 1
  - D3, Part 2

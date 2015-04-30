@@ -57,8 +57,8 @@ If you do not have two presentations listed below, then I will need your second 
  - Redis
  - ???
 - Ian M.
- - ???
- - ???
+ - [Couchbase](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Couchbase.pdf)
+ - [Cypher](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cypher%20(Neo4J%E2%80%99s%20Query%20Language).pdf)
 - Alexia N.
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
  - [Leaflet](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)

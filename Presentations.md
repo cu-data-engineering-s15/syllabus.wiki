@@ -19,7 +19,7 @@ This page will be used to track the presentations that students have made in the
 |04/07/2015|Phil|Flask|Slides|
 |04/07/2015|Piyush|Ruby on Rails|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)|
 |04/07/2015|Nate|Javascript|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/JavascriptClosuresDesignPatterns.pdf)|
-|04/02/2015|Vikas|Cassandra Indexing|Slides|
+|04/02/2015|Vikas|Cassandra Indexing|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/cassandra_indexes.pdf)|
 |04/02/2015|Sheefali|Cassandra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cassandra.pdf)|
 |04/02/2015|Priyanka|Riak|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Riak_PriyankaGoyal.pdf)|
 |03/31/2015|Upendra|Apache HBase|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHBase.pdf)|

@@ -63,8 +63,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask_AlexiaN.pdf)
  - [Leaflet](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Leaflet_AlexiaN.pdf)
 - Vikas M.
- - MongoDB
- - Cassandra Indexing
+ - [MongoDB](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/mongodb_intro.pdf)
+ - [Cassandra Indexing](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/cassandra_indexes.pdf)
 - Neil N.
  - Exelixi
  - Hama

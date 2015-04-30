@@ -46,3 +46,4 @@ This page will be used to track the presentations that students have made in the
 |David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)|
 |Joe|Google Cloud Platform|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GoogleCloudPlatformJoe.pdf)|
 |Edward Zhu|Node.js|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Node.pdf)|
+|Josh Fermin|Mongo Sharding + GridFS|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)|

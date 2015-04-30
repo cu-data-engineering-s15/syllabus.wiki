@@ -105,4 +105,4 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
 - Edward Z.
  - [Flux](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)
- - [Node.js](http://edwardzhu.me/node_presentation/)
+ - [Node.js](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Node.pdf)

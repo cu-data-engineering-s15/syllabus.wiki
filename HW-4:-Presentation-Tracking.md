@@ -9,7 +9,7 @@ If you do not have two presentations listed below, then I will need your second 
  - git
  - Puppet
 - Louis B.
- - Google's BigTable
+ - [Google's BigTable] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/BigTable.pdf)
  - HTML5
 - Tyler B.
  - Couch DB

@@ -14,7 +14,7 @@ This page will be used to track the presentations that students have made in the
 |04/16/2015|Dan Bye|Google|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)|
 |04/14/2015|Edward|Flux|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)|
 |04/14/2015|Will|Sinatra|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Sinatra-Will-DeRaad.pdf)|
-|04/14/2015|David|React|[Slides](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)|
+|04/14/2015|David Aragon|React|[Slides](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)|
 |04/09/2015|Josh|Spark|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)|
 |04/07/2015|Phil|Flask|Slides|
 |04/07/2015|Piyush|Ruby on Rails|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)|

@@ -34,7 +34,7 @@ If you do not have two presentations listed below, then I will need your second 
  - Vega
 - Joshua F.
  - [Spark](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)
- - Mongo Sharding + GridFS
+ - [Mongo Sharding + GridFS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)
 - Priyanka G.
  - Neo4J
  - Riak

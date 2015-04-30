@@ -64,7 +64,6 @@ Note: List your GitHub id after your name.
 - Dustin Taylor: taylordusting
 - Phillip Leonowens: phdrummer
 - Daniel Matthews:
-- Sanghee Kim:
 
 ---
 
@@ -89,3 +88,9 @@ Note: List your GitHub id after your name.
 
 - Nathan Lapinski: nathan-lapinski
 - Louis Boudhhou: deGonzz
+
+---
+
+### Team MUSE
+
+- Sanghee Kim: sangheestyle

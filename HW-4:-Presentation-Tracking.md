@@ -30,8 +30,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [Memcached](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)
  - [EmberJS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/EmberJS.pdf)
 - William D.
- - Sinatra
- - Vega
+ - [Sinatra](https://github.com/cu-data-engineering-s15/syllabus/tree/master/student_lectures/Sinatra-Will-DeRaad.pdf)
+ - [Vega](https://github.com/cu-data-engineering-s15/syllabus/tree/master/student_lectures/Vega - Will DeRaad.pdf)
 - Joshua F.
  - [Spark](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheSpark.pdf)
  - [Mongo Sharding + GridFS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)

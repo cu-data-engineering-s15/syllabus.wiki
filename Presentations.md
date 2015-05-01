@@ -35,7 +35,7 @@ This page will be used to track the presentations that students have made in the
 |01/22/2015|Alex|Github|[Slides](https://speakerdeck.com/zandrr/intro-to-github)|
 |01/22/2015|David|git|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/git.pdf?raw=true)/[Repo](https://github.com/driabwb/S15_Baird_Data_Lecture_Notes/blob/master/Presentations/Presentation.md)|
 |01/20/2015|Dustin|Markdown|[Slides](https://github.com/taylordusting/s15_Taylor_markdown)|
-
+|04/23/2015|Dheeraj Chinni Ranga|D3 Part-1|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/D3-Part1.pdf)|
 ### Other Presentations
 
 |Name|Topic|Link|

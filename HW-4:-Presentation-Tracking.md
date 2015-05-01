@@ -18,8 +18,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [Titan](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)
  - [Google Cloud Services](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)
 - Dheeraj C.
- - D3,Part 1(https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/D3-Part1.pdf)
- - D3,Part 2(https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/D3-Part2.pdf)
+ - [D3,Part-1](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/D3-Part1.pdf)
+ - [D3,Part-2](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/D3-Part2.pdf)
 - Alex Campbell
  - [Github](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GitHub_presentation.pdf)
  - [Hadoop](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hadoop_presentation.pdf)

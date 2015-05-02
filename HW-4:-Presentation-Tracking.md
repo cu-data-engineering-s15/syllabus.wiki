@@ -73,7 +73,7 @@ If you do not have two presentations listed below, then I will need your second 
  - RethinkDB
 - Piyush P.
  - [Ruby on Rails](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
- - Ext-js
+ - [Ext-js](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/DataEngg-%20ExtJS.pdf)
 - Kevin R.
  - [AngularJS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Angular.pdf)
  - [Survey of Visualization Techniques](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Survey%20of%20Visualization%20Techniques.pdf)

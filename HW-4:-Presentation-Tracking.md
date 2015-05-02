@@ -40,7 +40,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Riak](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Riak_PriyankaGoyal.pdf) 
 - Max H.
  - [Pig](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/apache_pig.pdf)
- - Hive
+ - [Hive] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hive_presentation.pdf)
 - Sanghee K.
  - ???
  - ???

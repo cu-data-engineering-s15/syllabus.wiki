@@ -39,3 +39,5 @@ Node - Edward Zhu
 Mongo Sharding + GridFS - Josh Fermin
 
 HTML5 - Louis BOUDDHOU
+
+Socket.io - Forrest Ridler

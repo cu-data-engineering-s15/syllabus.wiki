@@ -78,8 +78,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [AngularJS](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Angular.pdf)
  - [Survey of Visualization Techniques](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Survey%20of%20Visualization%20Techniques.pdf)
 - Forrest R.
- - [Kafka / Stream Processing]()
- - [Socket.IO]()
+ - [Kafka / Stream Processing](https://docs.google.com/presentation/d/14HrocrNAwUVN0KJHHqIRN57YPSedWMRSccZiQyp_ToI/edit?usp=sharing)
+ - [Socket.IO](https://docs.google.com/presentation/d/1Eua0dOU_8eRanF4CZ-ZnQFgLYAQzW6dwKc0TsiZk5zI/edit?usp=sharing)
 - Jonathan S.
  - [Docker] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
  - [Docker Hub] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker%20Hub.pdf)

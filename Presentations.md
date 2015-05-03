@@ -48,6 +48,7 @@ This page will be used to track the presentations that students have made in the
 |Brett|Jersey|[HTML](http://bunkrapp.com/present/3xtnk9/#1)/[PDF](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Jersey.pdf)|
 |David Aragon|Backbone|[Slides](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit?usp=sharing>)|
 |Joe|Google Cloud Platform|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/GoogleCloudPlatformJoe.pdf)|
+|Joe|fabric|[Slides](https://github.com/joco1508/fabricpresentation/blob/master/fabric.pdf)|
 |Edward Zhu|Node.js|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Node.pdf)|
 |Josh Fermin|Mongo Sharding + GridFS|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MongoGridFSPresentation.pdf)|
 |Catherine|EmberJS|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/EmberJS.pdf)|

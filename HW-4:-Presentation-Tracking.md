@@ -45,8 +45,8 @@ If you do not have two presentations listed below, then I will need your second 
  - ???
  - ???
 - Phil L.
- - Flask
- - LWAN
+ - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask.pdf)
+ - [LWAN](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/LWAN.pdf)
 - Nate L.
  - Javascript: Closures and Design Patterns
  - Javascript, Async and Promises

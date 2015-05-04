@@ -6,8 +6,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [React](https://github.com/DavidQL/intro-to-react/blob/master/slides/Intro%20to%20React.pdf)
  - [Backbone](https://docs.google.com/presentation/d/1mS3Q616WOqamprcDOWzMCT-pBKd3YNreZYNFD1rg8bM/edit#slide=id.p)
 - David B.
- - git
- - Puppet
+ - [git](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/git.pdf)
+ - [Puppet](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Puppet.pdf)
 - Louis B.
  - [Google's BigTable] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/BigTable.pdf)
  - HTML5

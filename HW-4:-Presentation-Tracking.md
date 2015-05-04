@@ -102,8 +102,8 @@ If you do not have two presentations listed below, then I will need your second 
  - Apache Solr
  - Capistrano
 - Heather W.
- - JavaScript InfoVis Toolkit
- - ???
+ - [JavaScript InfoVis Toolkit](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/JavaScript%20InfoVis%20Toolkit.pdf)
+ - [OrientDB](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/OrientDB.pdf)
 - Edward Z.
  - [Flux](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flux_Facebook.pdf)
  - [Node.js](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Node.pdf)

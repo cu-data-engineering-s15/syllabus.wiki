@@ -96,7 +96,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Markdown] (https://github.com/taylordusting/s15_Taylor_markdown)
  - [imgurAPI](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/imgurAPI.pdf)
 - Sheefali T.
- - Cassandra
+ - [Cassandra] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cassandra.pdf)
  - Apache Flink
 - Alex T.
  - Apache Solr

@@ -51,8 +51,8 @@ If you do not have two presentations listed below, then I will need your second 
  - Javascript: Closures and Design Patterns
  - Javascript, Async and Promises
 - Dan M.
- - DocumentDB on Azure
- - Linux VM on Azure
+ - [DocumentDB on Azure](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
+ - [Linux VM on Azure](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Creating%20a%20VM%20Running%20Linux%20on%20Azure.pdf)
 - Justin M.
  - Redis
  - ???

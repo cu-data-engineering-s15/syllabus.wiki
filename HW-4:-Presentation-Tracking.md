@@ -97,7 +97,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [imgurAPI](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/imgurAPI.pdf)
 - Sheefali T.
  - [Cassandra] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cassandra.pdf)
- - Apache Flink
+ - [Apache Flink] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheFlink.pdf)
 - Alex T.
  - Apache Solr
  - Capistrano

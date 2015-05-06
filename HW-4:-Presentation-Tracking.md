@@ -43,7 +43,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Hive] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hive_presentation.pdf)
 - Sanghee K.
  - [C3](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/c3.pdf)
- - ???
+ - [A bit more advance Git](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/a_bit_more_advance_git.pdf)
 - Phil L.
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask.pdf)
  - [LWAN](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/LWAN.pdf)

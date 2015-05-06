@@ -48,8 +48,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask.pdf)
  - [LWAN](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/LWAN.pdf)
 - Nate L.
- - Javascript: Closures and Design Patterns
- - Javascript, Async and Promises
+ - [Javascript: Closures and Design Patterns](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/JavascriptClosuresDesignPatterns.pdf)
+ - [Javascript, Async and Promises](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Async%20and%20Promises.pdf)
 - Dan M.
  - [DocumentDB on Azure](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)
  - [Linux VM on Azure](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Creating%20a%20VM%20Running%20Linux%20on%20Azure.pdf)

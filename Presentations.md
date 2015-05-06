@@ -61,3 +61,4 @@ This page will be used to track the presentations that students have made in the
 |Sanghee Kim|C3|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/c3.pdf)
 |Priya S.|Amazon Web Services|[Slides] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/AWS.pdf)
 |Priya S.|Map Reduce|[Slides] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MapReduce.pdf)
+|Sanghee Kim|A bit more advance Git|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/a_bit_more_advance_git.pdf)

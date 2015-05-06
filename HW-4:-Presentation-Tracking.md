@@ -84,8 +84,8 @@ If you do not have two presentations listed below, then I will need your second 
  - [Docker] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker.pdf)
  - [Docker Hub] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Docker%20Hub.pdf)
 - Priya S.
- - Amazon Web Services
- - ???
+ - [Amazon Web Services] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/AWS.pdf)
+ - [Map Reduce] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MapReduce.pdf)
 - Upendra S.
  - [Apache HBase] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHBase.pdf)
  - [Apache Storm] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheStorm.pdf)

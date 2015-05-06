@@ -42,7 +42,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Pig](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/apache_pig.pdf)
  - [Hive] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hive_presentation.pdf)
 - Sanghee K.
- - ???
+ - [C3](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/c3.pdf)
  - ???
 - Phil L.
  - [Flask](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Flask.pdf)

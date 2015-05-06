@@ -10,7 +10,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Puppet](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Puppet.pdf)
 - Louis B.
  - [Google's BigTable] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/BigTable.pdf)
- - HTML5
+ - Web Workers
 - Tyler B.
  - Couch DB
  - ???

@@ -63,3 +63,4 @@ This page will be used to track the presentations that students have made in the
 |Priya S.|Map Reduce|[Slides] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MapReduce.pdf)
 |Sanghee Kim|A bit more advanced Git|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/a_bit_more_advanced_git.pdf)
 |Louis BOUDDHOU|Web Workers|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/WebWorkersSlides.pdf)
+|Justin McBride|Chef Automation|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ChefAutomation.pdf)

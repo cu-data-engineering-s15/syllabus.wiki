@@ -58,3 +58,4 @@ This page will be used to track the presentations that students have made in the
 |Max Harris|Apache Pig|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/apache_pig.pdf)
 |Max Harris|Apache Hive|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/hive_presentation.pdf)
 |David Baird|Puppet|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Puppet.pdf)
+|Sanghee Kim|C3|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/c3.pdf)

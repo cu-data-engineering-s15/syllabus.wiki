@@ -27,7 +27,7 @@ This page will be used to track the presentations that students have made in the
 |03/31/2015|Upendra|Apache HBase|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHBase.pdf)|
 |04/09/2015|Upendra|Apache Storm|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheStorm.pdf)|
 |03/31/2015|Priyanka|Neo4J|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Neo4J_PriyankaGoyal.pdf)|
-|03/19/2015|Tyler|Couch DB|Slides|
+|03/19/2015|Tyler|Couch DB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/COUCHDB.pdf)|
 |03/19/2015|Dan|DocumentDB|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/documentdb.pdf)|
 |03/19/2015|Catherine|memcached|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/memcached.pdf)|
 |03/17/2015|Forrest|Apache Kafka|[Slides](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/kafka.pdf)|

@@ -55,7 +55,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Linux VM on Azure](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Creating%20a%20VM%20Running%20Linux%20on%20Azure.pdf)
 - Justin M.
  - Redis
- - ???
+ - Chef Automation
 - Ian M.
  - [Couchbase](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Couchbase.pdf)
  - [Cypher](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Cypher%20(Neo4J%E2%80%99s%20Query%20Language).pdf)

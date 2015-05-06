@@ -13,7 +13,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Web Workers] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/WebWorkersSlides.pdf)
 - Tyler B.
  - [Couch DB] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/COUCHDB.pdf)
- - ???
+ - [Machine Learning Regression] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/MachineLearning.pdf)
 - Dan B.
  - [Titan](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)
  - [Google Cloud Services](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Google%20Cloud%20Platform.pdf)

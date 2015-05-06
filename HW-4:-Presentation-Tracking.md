@@ -12,7 +12,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Google's BigTable] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/BigTable.pdf)
  - [Web Workers] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/WebWorkersSlides.pdf)
 - Tyler B.
- - Couch DB
+ - [Couch DB] (https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/COUCHDB.pdf)
  - ???
 - Dan B.
  - [Titan](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/Titan.pdf)

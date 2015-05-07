@@ -70,7 +70,7 @@ If you do not have two presentations listed below, then I will need your second 
  - [Hama](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/ApacheHama.pdf)
 - Brent P.
  - [Docker Compose](https://github.com/brent146/Docker_Compose/wiki)
- - RethinkDB
+ - [RethinkDB](https://github.com/brent146/RethinkDB/wiki)
 - Piyush P.
  - [Ruby on Rails](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/RubyOnRails.pdf)
  - [Ext-js](https://github.com/cu-data-engineering-s15/syllabus/blob/master/student_lectures/DataEngg-%20ExtJS.pdf)
